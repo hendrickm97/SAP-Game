@@ -1,0 +1,2181 @@
+{
+  "MM": [
+    {
+      "id": 1,
+      "pergunta": "Qual a sequência correta da estrutura organizacional de cima para baixo?",
+      "alternativas": [
+        "Empresa - Mandante - Centro - Depósito",
+        "Mandante - Centro - Empresa - Depósito",
+        "Mandante - Empresa - Centro - Depósito",
+        "Centro - Mandante - Empresa - Depósito"
+      ],
+      "respostasCorretas": ["Mandante - Empresa - Centro - Depósito"]
+    },
+    {
+      "id": 2,
+      "pergunta": "Quais são os três dados mestre mais importantes no processo de suprimento?",
+      "alternativas": [
+        "Mestre de Fornecedores, Mestre de Materiais e Condições de Pagamento",
+        "Parceiro de Negócios, Material e Requisição de Compra",
+        "Parceiro de Negócios (Fornecedor), Material e Registro Info para Compras",
+        "Mestre de Materiais, Grupo de Mercadorias e Mestre de Serviços"
+      ],
+      "respostasCorretas": [
+        "Parceiro de Negócios (Fornecedor), Material e Registro Info para Compras"
+      ]
+    },
+    {
+      "id": 3,
+      "pergunta": "Ao criar um Parceiro de Negócios (Business Partner), quais são as três categorias possíveis para classificá-lo?",
+      "alternativas": [
+        "Pessoa, Organização e Grupo",
+        "Cliente, Fornecedor e Transportadora",
+        "Nacional, Internacional e Regional",
+        "Ativo, Inativo e Bloqueado"
+      ],
+      "respostasCorretas": ["Pessoa, Organização e Grupo"]
+    },
+    {
+      "id": 4,
+      "pergunta": "Qual app SAP Fiori é utilizado para criar, modificar e monitorar pedidos de compra?",
+      "alternativas": [
+        "Registrar entrada de mercadorias",
+        "Criar fatura de fornecedores",
+        "Administrar pedidos de compra",
+        "Síntese de suprimento"
+      ],
+      "respostasCorretas": ["Administrar pedidos de compra"]
+    },
+    {
+      "id": 5,
+      "pergunta": "Qual é o tipo de movimento padrão para uma entrada de mercadorias (EM) referente a um pedido de compra?",
+      "alternativas": [
+        "122 (Devolução ao fornecedor)",
+        "301 (Transferência de centro para centro)",
+        "501 (EM sem pedido de compra)",
+        "101 (EM para pedido de compra)"
+      ],
+      "respostasCorretas": ["101 (EM para pedido de compra)"]
+    },
+    {
+      "id": 6,
+      "pergunta": "No processo de Consignação, a obrigação de pagamento ao fornecedor é gerada quando:",
+      "alternativas": [
+        "O pedido de compra de consignação é criado e aprovado no sistema",
+        "A entrada de mercadorias é registrada no estoque especial de consignação",
+        "Uma quantidade do material é retirada do estoque em consignação para uso",
+        "A fatura correspondente ao material em consignação é recebida do fornecedor"
+      ],
+      "respostasCorretas": [
+        "Uma quantidade do material é retirada do estoque em consignação para uso"
+      ]
+    },
+    {
+      "id": 7,
+      "pergunta": "No processo de Subcontratação, quem fornece os componentes para a fabricação do produto final?",
+      "alternativas": [
+        "A própria empresa fornece os componentes ao subcontratado",
+        "O subcontratado é responsável por adquirir todos os componentes no mercado",
+        "Um terceiro fornecedor entrega os componentes diretamente ao subcontratado",
+        "Os componentes são baixados do estoque do fornecedor automaticamente via EDI"
+      ],
+      "respostasCorretas": [
+        "A própria empresa fornece os componentes ao subcontratado"
+      ]
+    },
+    {
+      "id": 8,
+      "pergunta": "Qual é a principal diferença ao criar um item de pedido para material de consumo em comparação com um material de estoque?",
+      "alternativas": [
+        "É obrigatório informar o peso líquido e o peso bruto do material de consumo",
+        "Não é permitido utilizar um código de material com um mestre de materiais existente",
+        "É necessário informar uma categoria de classificação contábil",
+        "O preço para material de consumo deve ser obtido obrigatoriamente do registro info"
+      ],
+      "respostasCorretas": [
+        "É necessário informar uma categoria de classificação contábil"
+      ]
+    },
+    {
+      "id": 9,
+      "pergunta": "O que é um 'Info Record' (Registro Info) no SAP MM?",
+      "alternativas": [
+        "Um registro mestre com todos os dados básicos de um material específico",
+        "Um registro mestre com os dados gerais e bancários de um fornecedor",
+        "Uma relação entre um material e um fornecedor com condições de preço e dados",
+        "Um relatório padrão que exibe o estoque atual de um grupo de materiais"
+      ],
+      "respostasCorretas": [
+        "Uma relação entre um material e um fornecedor com condições de preço e dados"
+      ]
+    },
+    {
+      "id": 10,
+      "pergunta": "Se um registro info não possui condições de preço válidas, de onde o sistema propõe o preço ao criar um pedido?",
+      "alternativas": [
+        "O sistema busca o preço padrão ou o preço médio móvel do mestre de materiais",
+        "O sistema calcula uma média de preços dos últimos pedidos de compra registrados",
+        "O sistema emite uma mensagem de erro e impede a criação do pedido de compra",
+        "Do último documento de compras gravado no registro info"
+      ],
+      "respostasCorretas": [
+        "Do último documento de compras gravado no registro info"
+      ]
+    },
+    {
+      "id": 11,
+      "pergunta": "O processo 'Three-Way Match' no SAP MM compara quais documentos? (Selecione todos os aplicáveis)",
+      "alternativas": [
+        "Pedido de Compra",
+        "Ordem de Venda",
+        "Entrada de Mercadoria",
+        "Verificação de Fatura"
+      ],
+      "respostasCorretas": [
+        "Pedido de Compra",
+        "Entrada de Mercadoria",
+        "Verificação de Fatura"
+      ]
+    },
+    {
+      "id": 12,
+      "pergunta": "Para um material com controle de preço 'S' (Preço Padrão), se o preço do pedido é R$120 e o preço padrão no mestre de materiais é R$100, o que acontece na entrada de mercadorias (EM) de 10 unidades?",
+      "alternativas": [
+        "A conta de estoque é debitada em R$1200 e o preço padrão é atualizado para R$120",
+        "A conta de estoque é debitada em R$1000 e a diferença de R$200 é lançada em uma conta de diferenças de preço",
+        "A entrada de mercadorias é bloqueada pelo sistema devido à divergência de preço",
+        "A conta de estoque é debitada em R$1200 e a conta EM/EF é creditada em R$1000"
+      ],
+      "respostasCorretas": [
+        "A conta de estoque é debitada em R$1000 e a diferença de R$200 é lançada em uma conta de diferenças de preço"
+      ]
+    },
+    {
+      "id": 13,
+      "pergunta": "Para um material com controle de preço 'V' (Preço Médio Móvel), o que acontece com o valor em estoque quando há uma diferença entre o preço do pedido e o preço da fatura?",
+      "alternativas": [
+        "A diferença de valor é sempre lançada em uma conta de despesa separada",
+        "O sistema lança a diferença na conta de estoque, recalculando o valor do estoque e o preço médio móvel",
+        "O sistema impede o lançamento da fatura até que a divergência seja corrigida",
+        "O valor em estoque não é alterado, apenas o preço médio móvel é recalculado"
+      ],
+      "respostasCorretas": [
+        "O sistema lança a diferença na conta de estoque, recalculando o valor do estoque e o preço médio móvel"
+      ]
+    },
+    {
+      "id": 14,
+      "pergunta": "Qual das seguintes opções NÃO é um pré-requisito para a criação automática de pedidos a partir de requisições de compra?",
+      "alternativas": [
+        "O código 'Pedido automático' deve estar marcado no mestre de materiais (visão de compras)",
+        "O código 'Pedido automático' deve estar marcado no mestre de fornecedores (dados da organização de compras)",
+        "Uma fonte de suprimento válida deve estar atribuída ao item da requisição de compra",
+        "O material deve ter controle de preço 'S' (Preço Padrão)"
+      ],
+      "respostasCorretas": [
+        "O material deve ter controle de preço 'S' (Preço Padrão)"
+      ]
+    },
+    {
+      "id": 15,
+      "pergunta": "O que é o processo de ERS (Evaluated Receipt Settlement) ou Faturamento Automático de EM?",
+      "alternativas": [
+        "Um processo de recebimento onde a fatura eletrônica do fornecedor é validada pelo sistema",
+        "Um processo onde o sistema cria a fatura automaticamente com base nos dados do pedido e da entrada de mercadorias, sem que o fornecedor precise enviar uma fatura",
+        "Um processo automático para avaliar a performance do fornecedor a cada nova entrega",
+        "Um relatório gerencial que lista todos os recebimentos que ainda não foram faturados"
+      ],
+      "respostasCorretas": [
+        "Um processo onde o sistema cria a fatura automaticamente com base nos dados do pedido e da entrada de mercadorias, sem que o fornecedor precise enviar uma fatura"
+      ]
+    },
+    {
+      "id": 16,
+      "pergunta": "Na transação MIGO, ao registrar uma entrada de mercadorias para um item de consumo com o indicador 'EM não avaliada' marcado, qual o impacto na contabilidade financeira (FI)?",
+      "alternativas": [
+        "A conta de consumo é debitada e a conta EM/EF é creditada no momento da EM",
+        "A conta de estoque é debitada e a conta do fornecedor é creditada imediatamente",
+        "Nenhum documento contábil é criado em FI no momento da entrada de mercadorias",
+        "Um documento de material é criado, mas os valores são lançados em contas transitórias"
+      ],
+      "respostasCorretas": [
+        "Nenhum documento contábil é criado em FI no momento da entrada de mercadorias"
+      ]
+    },
+    {
+      "id": 17,
+      "pergunta": "Qual a finalidade da Lista de Opções de Fornecimento?",
+      "alternativas": [
+        "Um relatório que lista todos os materiais que podem ser fornecidos por um parceiro",
+        "Gerenciar fontes de suprimento para um material em um centro, podendo definir fontes fixas ou bloqueadas para períodos específicos",
+        "Uma lista de todos os fornecedores ativos e bloqueados que estão cadastrados no sistema",
+        "Uma ferramenta para definir e gerenciar as estratégias de liberação para pedidos de compra"
+      ],
+      "respostasCorretas": [
+        "Gerenciar fontes de suprimento para um material em um centro, podendo definir fontes fixas ou bloqueadas para períodos específicos"
+      ]
+    },
+    {
+      "id": 18,
+      "pergunta": "No Planejamento de Necessidades de Material (MRP) por ponto de reabastecimento, o suprimento é acionado quando:",
+      "alternativas": [
+        "O sistema dispara o suprimento quando o estoque físico do material atinge o nível zero",
+        "O planejamento de necessidades é acionado assim que o estoque de segurança é consumido",
+        "O estoque disponível fica abaixo do ponto de reabastecimento definido",
+        "O suprimento é acionado por uma nova ordem de venda, sem considerar o estoque atual"
+      ],
+      "respostasCorretas": [
+        "O estoque disponível fica abaixo do ponto de reabastecimento definido"
+      ]
+    },
+    {
+      "id": 19,
+      "pergunta": "Qual a função da Classe de Avaliação no mestre de materiais?",
+      "alternativas": [
+        "Sua função é determinar o preço de venda padrão para um produto no módulo de SD",
+        "Agrupar materiais para que os movimentos de mercadorias atualizem as mesmas contas de estoque no Razão (G/L)",
+        "Utilizada para definir se um material é relevante para compras, vendas ou ambos",
+        "Serve para classificar os materiais conforme a sua importância (Curva ABC) no sistema"
+      ],
+      "respostasCorretas": [
+        "Agrupar materiais para que os movimentos de mercadorias atualizem as mesmas contas de estoque no Razão (G/L)"
+      ]
+    },
+    {
+      "id": 20,
+      "pergunta": "Quais dos seguintes são pré-requisitos para o Faturamento Automático de EM (ERS)? (Selecione todas as aplicáveis)",
+      "alternativas": [
+        "O código para ERS deve estar ativo no mestre de fornecedores",
+        "O item do pedido deve ter o código de 'Revisão de faturas baseada na EM' marcado",
+        "O fornecedor deve estar localizado no mesmo país da empresa",
+        "Um código de imposto deve estar presente no item do pedido"
+      ],
+      "respostasCorretas": [
+        "O código para ERS deve estar ativo no mestre de fornecedores",
+        "O item do pedido deve ter o código de 'Revisão de faturas baseada na EM' marcado",
+        "Um código de imposto deve estar presente no item do pedido"
+      ]
+    }
+  ],
+  "SD": [
+    {
+      "id": 21,
+      "pergunta": "Qual é a sequência correta das etapas do processo de vendas 'do pedido ao pagamento' (Order-to-Cash)?",
+      "alternativas": [
+        "Pré-vendas → Expedição → Vendas → Faturamento → Pagamento",
+        "Vendas → Pré-vendas → Expedição → Pagamento → Faturamento",
+        "Pré-vendas → Vendas → Expedição → Faturamento → Pagamento",
+        "Vendas → Faturamento → Expedição → Pagamento → Pré-vendas"
+      ],
+      "respostasCorretas": [
+        "Pré-vendas → Vendas → Expedição → Faturamento → Pagamento"
+      ]
+    },
+    {
+      "id": 22,
+      "pergunta": "Uma 'Área de Vendas' é uma combinação obrigatória de quais três unidades organizacionais?",
+      "alternativas": [
+        "Empresa, Centro e Organização de Compras",
+        "Organização de Vendas, Canal de Distribuição e Setor de Atividade",
+        "Organização de Vendas, Grupo de Vendedores e Local de Expedição",
+        "Canal de Distribuição, Escritório de Vendas e Empresa"
+      ],
+      "respostasCorretas": [
+        "Organização de Vendas, Canal de Distribuição e Setor de Atividade"
+      ]
+    },
+    {
+      "id": 23,
+      "pergunta": "No SAP S/4HANA Sales, o que um 'Canal de Distribuição' representa?",
+      "alternativas": [
+        "Representa o agrupamento de produtos ou serviços oferecidos pela empresa",
+        "A unidade organizacional que representa a localização física do estoque",
+        "A entidade legal independente que é responsável pelo balanço financeiro",
+        "O meio pelo qual mercadorias e serviços chegam ao cliente (ex: varejo, atacado)"
+      ],
+      "respostasCorretas": [
+        "O meio pelo qual mercadorias e serviços chegam ao cliente (ex: varejo, atacado)"
+      ]
+    },
+    {
+      "id": 24,
+      "pergunta": "Um documento de vendas, como uma Ordem de Cliente, é estruturado em quais três níveis principais?",
+      "alternativas": [
+        "Cabeçalho, Item e Condição de Preço",
+        "Cabeçalho, Item e Divisão da Remessa",
+        "Dados Gerais, Dados de Vendas e Dados Contábeis",
+        "Ordem, Entrega e Fatura"
+      ],
+      "respostasCorretas": ["Cabeçalho, Item e Divisão da Remessa"]
+    },
+    {
+      "id": 25,
+      "pergunta": "Quais são as quatro funções de parceiro obrigatórias que são criadas automaticamente quando a função de PN 'Cliente' é atribuída a um parceiro de negócios?",
+      "alternativas": [
+        "Emissor da ordem, Transportadora, Representante de Vendas e Contato",
+        "Emissor da ordem, Recebedor da mercadoria, Recebedor da fatura e Pagador",
+        "Cliente, Fornecedor, Contato Pessoal e Responsável Financeiro",
+        "Pagador, Representante, Gerente de Crédito e Emissor da ordem"
+      ],
+      "respostasCorretas": [
+        "Emissor da ordem, Recebedor da mercadoria, Recebedor da fatura e Pagador"
+      ]
+    },
+    {
+      "id": 26,
+      "pergunta": "Qual documento é o ponto de partida para o processo de expedição e serve como base para o picking e a saída de mercadorias?",
+      "alternativas": [
+        "A Ordem do Cliente",
+        "O Documento de Faturamento",
+        "A Cotação de Vendas",
+        "A Entrega"
+      ],
+      "respostasCorretas": ["A Entrega"]
+    },
+    {
+      "id": 27,
+      "pergunta": "Qual é a principal diferença no processo de vendas para um 'Produto de Serviço' em comparação com um 'Material em Estoque'?",
+      "alternativas": [
+        "O produto de serviço não requer uma condição de preço no documento de vendas",
+        "O produto de serviço não passa pelo processo de expedição e é faturado com referência à ordem do cliente",
+        "O produto de serviço não permite a aplicação de descontos ou sobretaxas",
+        "O produto de serviço exige uma estratégia de liberação aprovada por um gerente"
+      ],
+      "respostasCorretas": [
+        "O produto de serviço não passa pelo processo de expedição e é faturado com referência à ordem do cliente"
+      ]
+    },
+    {
+      "id": 28,
+      "pergunta": "Qual é o propósito de uma Cotação no processo de pré-vendas?",
+      "alternativas": [
+        "É um documento interno para requisitar a compra de novos materiais de estoque",
+        "É uma oferta legalmente vinculativa para o cliente por um período de tempo definido",
+        "É o documento contábil final que registra a receita da venda realizada",
+        "É um relatório que lista o histórico de compras de um determinado cliente"
+      ],
+      "respostasCorretas": [
+        "É uma oferta legalmente vinculativa para o cliente por um período de tempo definido"
+      ]
+    },
+    {
+      "id": 29,
+      "pergunta": "OS apps SAP Fiori são divididos em três tipos. Quais são eles?",
+      "alternativas": [
+        "Simples, Intermediário e Avançado",
+        "Vendas, Compras e Finanças",
+        "Transacional, Analítico e Fichas Informativas",
+        "Desktop, Web e Mobile"
+      ],
+      "respostasCorretas": ["Transacional, Analítico e Fichas Informativas"]
+    },
+    {
+      "id": 30,
+      "pergunta": "O que a unidade organizacional 'Local de Expedição' controla?",
+      "alternativas": [
+        "A determinação de preço de venda para todos os materiais em um centro específico",
+        "As atividades de expedição, sendo que cada entrega é processada por exatamente um local de expedição",
+        "A negociação de termos e condições de venda com os clientes de uma região",
+        "O agrupamento de produtos acabados de acordo com a sua linha de produção"
+      ],
+      "respostasCorretas": [
+        "As atividades de expedição, sendo que cada entrega é processada por exatamente um local de expedição"
+      ]
+    },
+    {
+      "id": 31,
+      "pergunta": "Qual das seguintes visões NÃO pertence aos dados de vendas no mestre de materiais?",
+      "alternativas": [
+        "Vendas: dados da organização de vendas 1",
+        "Vendas: dados gerais/do centro",
+        "MRP 1 ",
+        "Texto de vendas do material"
+      ],
+      "respostasCorretas": ["MRP 1 "]
+    },
+    {
+      "id": 32,
+      "pergunta": "O lançamento da 'Saída de Mercadorias' (Post Goods Issue) no processo de expedição aciona diversas atividades no sistema. Quais das seguintes são acionadas? (Selecione todas as aplicáveis)",
+      "alternativas": [
+        "Atualização da quantidade em estoque",
+        "Criação de documentos para contabilidade",
+        "A entrega passa a ser relevante para o faturamento",
+        "Criação de uma nova ordem de compra para reposição"
+      ],
+      "respostasCorretas": [
+        "Atualização da quantidade em estoque",
+        "Criação de documentos para contabilidade",
+        "A entrega passa a ser relevante para o faturamento"
+      ]
+    },
+    {
+      "id": 33,
+      "pergunta": "Um representante de vendas altera as condições de pagamento no registro mestre de um cliente. Qual é o impacto dessa mudança em uma ordem de cliente que já havia sido criada para esse cliente?",
+      "alternativas": [
+        "A ordem de cliente existente é atualizada automaticamente com as novas condições",
+        "As modificações em dados mestre não afetam documentos de vendas já criados",
+        "A ordem de cliente é bloqueada para faturamento até a confirmação manual da alteração",
+        "Um novo item é adicionado automaticamente na ordem com as novas condições"
+      ],
+      "respostasCorretas": [
+        "As modificações em dados mestre não afetam documentos de vendas já criados"
+      ]
+    },
+    {
+      "id": 34,
+      "pergunta": "É possível combinar múltiplas entregas em um único documento de faturamento. Qual das seguintes opções é um pré-requisito para que isso aconteça?",
+      "alternativas": [
+        "Todas as entregas devem ter sido criadas no mesmo dia pelo mesmo usuário",
+        "Todos os itens devem pertencer ao mesmo grupo de mercadorias e centro",
+        "As entregas devem compartilhar características como Pagador, Data de Faturamento e País",
+        "A quantidade total dos itens não pode exceder um limite de peso pré-definido"
+      ],
+      "respostasCorretas": [
+        "As entregas devem compartilhar características como Pagador, Data de Faturamento e País"
+      ]
+    },
+    {
+      "id": 35,
+      "pergunta": "Qual a finalidade principal do 'Fluxo do Processo' em um documento de vendas?",
+      "alternativas": [
+        "Calcular o preço líquido do pedido e as condições de impostos aplicáveis",
+        "Exibir o histórico e o status de todos os documentos precedentes e subsequentes",
+        "Definir as datas de entrega para cada item da ordem com base na disponibilidade",
+        "Mostrar a estrutura de custos do produto vendido e a margem de lucro do pedido"
+      ],
+      "respostasCorretas": [
+        "Exibir o histórico e o status de todos os documentos precedentes e subsequentes"
+      ]
+    },
+    {
+      "id": 36,
+      "pergunta": "No SAP S/4HANA Sales, os dados mestre da condição são a principal fonte de informação para qual processo automático?",
+      "alternativas": [
+        "Verificação de disponibilidade de material (ATP)",
+        "Determinação de preço",
+        "Criação de parceiros de negócios",
+        "Definição de rotas de transporte"
+      ],
+      "respostasCorretas": ["Determinação de preço"]
+    },
+    {
+      "id": 37,
+      "pergunta": "Verdadeiro ou Falso: Uma Organização de Vendas pode ser atribuída a múltiplas Empresas.",
+      "alternativas": ["Verdadeiro", "Falso"],
+      "respostasCorretas": ["Falso"]
+    },
+    {
+      "id": 38,
+      "pergunta": "O que o app analítico 'Execução da ordem do cliente' (Sales Order Fulfillment) permite ao usuário fazer?",
+      "alternativas": [
+        "Apenas criar novas ordens de cliente a partir de um modelo pré-definido",
+        "Visualizar o balanço financeiro da empresa e a demonstração de resultados",
+        "Criar campanhas de marketing direcionadas para novos produtos e clientes",
+        "Analisar e resolver problemas que impedem o cumprimento de ordens"
+      ],
+      "respostasCorretas": [
+        "Analisar e resolver problemas que impedem o cumprimento de ordens"
+      ]
+    },
+    {
+      "id": 39,
+      "pergunta": "Quando um item de uma cotação com 10 unidades é referenciado em uma ordem de cliente com apenas 3 unidades, qual é o status de referência do item da cotação (considerando a configuração padrão)?",
+      "alternativas": ["Concluído", "Em processamento", "Aberto", "Bloqueado"],
+      "respostasCorretas": ["Em processamento"]
+    },
+    {
+      "id": 40,
+      "pergunta": "Para que os dados de vendas de um material sejam utilizados, eles devem ser criados para uma combinação específica de:",
+      "alternativas": [
+        "Centro e Depósito",
+        "Empresa e Centro",
+        "Organização de Vendas e Canal de Distribuição",
+        "Grupo de Compradores e Organização de Compras"
+      ],
+      "respostasCorretas": ["Organização de Vendas e Canal de Distribuição"]
+    }
+  ],
+  "FI": [
+    {
+      "id": 41,
+      "pergunta": "Qual é a unidade organizacional mais importante na Contabilidade Financeira (FI), representando uma entidade legal autônoma?",
+      "alternativas": [
+        "Centro",
+        "Mandante",
+        "Empresa",
+        "Área de contabilidade de custos"
+      ],
+      "respostasCorretas": ["Empresa"]
+    },
+    {
+      "id": 42,
+      "pergunta": "O que é o 'Diário Universal' (Universal Journal ou tabela ACDOCA) no SAP S/4HANA?",
+      "alternativas": [
+        "Um relatório customizado que mostra apenas as despesas da empresa.",
+        "Uma tabela de itens que unifica dados de FI e CO, servindo como fonte única da verdade.",
+        "O local onde os dados mestre de clientes e fornecedores são armazenados.",
+        "Um módulo do sistema utilizado para gerenciar apenas pagamentos automáticos."
+      ],
+      "respostasCorretas": [
+        "Uma tabela de itens que unifica dados de FI e CO, servindo como fonte única da verdade."
+      ]
+    },
+    {
+      "id": 43,
+      "pergunta": "Um registro mestre de Conta do Razão é dividido em dois segmentos principais. Quais são eles?",
+      "alternativas": [
+        "Segmento de Vendas e Segmento de Compras",
+        "Segmento de Custos e Segmento de Receitas",
+        "Segmento do Plano de Contas e Segmento da Empresa",
+        "Segmento de Ativos e Segmento de Passivos"
+      ],
+      "respostasCorretas": ["Segmento do Plano de Contas e Segmento da Empresa"]
+    },
+    {
+      "id": 44,
+      "pergunta": "Qual é a principal finalidade da Contabilidade Financeira (FI) em contraste com a Contabilidade Gerencial (CO)?",
+      "alternativas": [
+        "Analisar dados com um foco interno para otimizar os processos da empresa.",
+        "Foco externo, para atender a requisitos legais, fiscais e fornecer relatórios a stakeholders.",
+        "Apenas calcular os custos de produção de um material ou serviço.",
+        "Gerenciar o fluxo de caixa da empresa e os principais riscos de mercado."
+      ],
+      "respostasCorretas": [
+        "Foco externo, para atender a requisitos legais, fiscais e fornecer relatórios a stakeholders."
+      ]
+    },
+    {
+      "id": 45,
+      "pergunta": "No SAP S/4HANA, os dados mestre de clientes e fornecedores são gerenciados centralmente através de qual objeto?",
+      "alternativas": [
+        "Registro Info de Compras",
+        "Centro de Custo",
+        "Parceiro de Negócios (Business Partner)",
+        "Ordem de Venda"
+      ],
+      "respostasCorretas": ["Parceiro de Negócios (Business Partner)"]
+    },
+    {
+      "id": 46,
+      "pergunta": "Qual é a função da 'Conta de Reconciliação' no cadastro de um cliente ou fornecedor?",
+      "alternativas": [
+        "Sua função principal é calcular os descontos de pagamento por pontualidade.",
+        "É uma conta do Razão que conecta o livro auxiliar (clientes/fornecedores) ao livro principal.",
+        "Serve para armazenar o endereço principal e os dados de contato do parceiro de negócios.",
+        "Utilizada para definir o limite máximo de crédito que pode ser concedido ao cliente."
+      ],
+      "respostasCorretas": [
+        "É uma conta do Razão que conecta o livro auxiliar (clientes/fornecedores) ao livro principal."
+      ]
+    },
+    {
+      "id": 47,
+      "pergunta": "Qual das seguintes opções representa o ciclo de vida de um ativo na Contabilidade do Imobilizado?",
+      "alternativas": [
+        "Aquisição → Baixa → Depreciação → Criação do mestre",
+        "Criação do mestre → Aquisição → Depreciação → Baixa",
+        "Depreciação → Criação do mestre → Aquisição → Baixa",
+        "Aquisição → Depreciação → Transferência → Venda"
+      ],
+      "respostasCorretas": [
+        "Criação do mestre → Aquisição → Depreciação → Baixa"
+      ]
+    },
+    {
+      "id": 48,
+      "pergunta": "No processo de Contas a Pagar, o que é o 'processamento de pagamento automático' (transação F110)?",
+      "alternativas": [
+        "Um programa que seleciona faturas pendentes e cria os meios de pagamento.",
+        "Um processo totalmente manual utilizado para a impressão de cheques nominais.",
+        "Um relatório detalhado de todas as faturas que foram pagas no último mês.",
+        "Uma ferramenta exclusiva para a criação de novas faturas de fornecedores no sistema."
+      ],
+      "respostasCorretas": [
+        "Um programa que seleciona faturas pendentes e cria os meios de pagamento."
+      ]
+    },
+    {
+      "id": 49,
+      "pergunta": "O que é um 'Ledger Principal' (Leading Ledger) na Contabilidade Geral?",
+      "alternativas": [
+        "Um ledger opcional utilizado apenas para relatórios gerenciais específicos.",
+        "Um ledger obrigatório, integrado ao CO, que reflete o princípio contábil do grupo.",
+        "Um ledger usado exclusivamente para o registro de despesas de viagem de funcionários.",
+        "Um ledger que contém apenas dados planejados, nunca dados reais da empresa."
+      ],
+      "respostasCorretas": [
+        "Um ledger obrigatório, integrado ao CO, que reflete o princípio contábil do grupo."
+      ]
+    },
+    {
+      "id": 50,
+      "pergunta": "Qual é a função de um 'Centro de Custo' na Contabilidade Gerencial (CO)?",
+      "alternativas": [
+        "É uma unidade organizacional que gera receita através das vendas de produtos.",
+        "É um local onde os custos indiretos ocorrem dentro da empresa, como um departamento.",
+        "É um registro mestre para um produto acabado ou semi-acabado.",
+        "É a conta bancária principal da empresa para transações de pagamento."
+      ],
+      "respostasCorretas": [
+        "É um local onde os custos indiretos ocorrem dentro da empresa, como um departamento."
+      ]
+    },
+    {
+      "id": 51,
+      "pergunta": "Qual app SAP Fiori é utilizado para lançar um documento contábil diretamente no Razão?",
+      "alternativas": [
+        "Administrar Centros de Custo",
+        "Exibir Saldos de Fornecedores",
+        "Registrar Lançamentos Contábeis",
+        "Administrar Contas Bancárias"
+      ],
+      "respostasCorretas": ["Registrar Lançamentos Contábeis"]
+    },
+    {
+      "id": 52,
+      "pergunta": "Qual 'Tipo de Conta do Razão' deve ser selecionado para uma conta que precisa ser relevante tanto para FI (como despesa) quanto para CO (como custo)?",
+      "alternativas": [
+        "Conta de balanço patrimonial",
+        "Despesa ou rendimento não operacional",
+        "Custos primários ou receitas",
+        "Custos secundários"
+      ],
+      "respostasCorretas": ["Custos primários ou receitas"]
+    },
+    {
+      "id": 53,
+      "pergunta": "O que é o processo de 'Correspondência em três etapas' (Three-Way Match) na Revisão de Faturas Logísticas?",
+      "alternativas": [
+        "A comparação entre a Fatura, a Ordem de Venda e a Entrega de saída.",
+        "A comparação entre Pedido, Entrada de Mercadorias e Fatura para verificar consistência.",
+        "A aprovação sequencial da fatura por três gerentes de departamentos diferentes.",
+        "O processo de pagamento de uma única fatura em três parcelas distintas."
+      ],
+      "respostasCorretas": [
+        "A comparação entre Pedido, Entrada de Mercadorias e Fatura para verificar consistência."
+      ]
+    },
+    {
+      "id": 54,
+      "pergunta": "Qual é a principal função do 'Plano de Contas Operacional'?",
+      "alternativas": [
+        "É opcional e utilizado apenas para relatórios consolidados do grupo.",
+        "É obrigatório e contém as contas do Razão para os lançamentos diários.",
+        "Contém apenas as contas de reconciliação de clientes e fornecedores.",
+        "É usado exclusivamente para a contabilização de ativos fixos e depreciação."
+      ],
+      "respostasCorretas": [
+        "É obrigatório e contém as contas do Razão para os lançamentos diários."
+      ]
+    },
+    {
+      "id": 55,
+      "pergunta": "Qual das seguintes transações é um exemplo de custo secundário, relevante apenas para a Contabilidade Gerencial (CO)?",
+      "alternativas": [
+        "O lançamento de uma fatura de aluguel de um escritório administrativo.",
+        "O pagamento dos salários dos funcionários no final do mês.",
+        "A alocação interna de custos de TI de um centro de custo para outro.",
+        "A venda de um produto acabado para um cliente final."
+      ],
+      "respostasCorretas": [
+        "A alocação interna de custos de TI de um centro de custo para outro."
+      ]
+    },
+    {
+      "id": 56,
+      "pergunta": "No SAP S/4HANA, qual objeto mestre é a ponte para derivar um 'Segmento' em um documento financeiro, auxiliando no reporting por segmento (ex: IFRS)?",
+      "alternativas": [
+        "O Centro",
+        "A Conta do Razão",
+        "O Centro de Lucro",
+        "O Mestre de Materiais"
+      ],
+      "respostasCorretas": ["O Centro de Lucro"]
+    },
+    {
+      "id": 57,
+      "pergunta": "O que a 'Classe do Imobilizado' controla? (Selecione todas as aplicáveis)",
+      "alternativas": [
+        "A determinação de contas do Razão para os movimentos do ativo.",
+        "A faixa de numeração do imobilizado.",
+        "A moeda de transação do imobilizado.",
+        "Os parâmetros de depreciação propostos."
+      ],
+      "respostasCorretas": [
+        "A determinação de contas do Razão para os movimentos do ativo.",
+        "A faixa de numeração do imobilizado.",
+        "Os parâmetros de depreciação propostos."
+      ]
+    },
+    {
+      "id": 58,
+      "pergunta": "Na 'Análise de Rentabilidade' (CO-PA), o que é um 'Objeto de Resultado'?",
+      "alternativas": [
+        "É um sinônimo para um centro de custo dentro da contabilidade gerencial.",
+        "É uma combinação de características (produto, cliente, etc.) que define um segmento de mercado.",
+        "É o documento contábil final gerado no encerramento do período fiscal.",
+        "É um tipo específico de ativo intangível, como uma patente ou marca."
+      ],
+      "respostasCorretas": [
+        "É uma combinação de características (produto, cliente, etc.) que define um segmento de mercado."
+      ]
+    },
+    {
+      "id": 59,
+      "pergunta": "O que o conceito de 'Ledgers Não Principais' (Non-Leading Ledgers) permite que uma empresa faça?",
+      "alternativas": [
+        "Apenas registrar lançamentos contábeis que envolvam moedas estrangeiras.",
+        "Realizar a prestação de contas paralela para diferentes princípios contábeis.",
+        "Arquivar documentos financeiros antigos que já foram auditados.",
+        "Criar centros de custo virtuais para fins de simulação e planejamento."
+      ],
+      "respostasCorretas": [
+        "Realizar a prestação de contas paralela para diferentes princípios contábeis."
+      ]
+    },
+    {
+      "id": 60,
+      "pergunta": "Verdadeiro ou Falso: No SAP S/4HANA, é possível atribuir múltiplas Empresas a uma única Área de Contabilidade de Custos, desde que utilizem o mesmo plano de contas e a mesma variante de exercício fiscal.",
+      "alternativas": ["Verdadeiro", "Falso"],
+      "respostasCorretas": ["Verdadeiro"]
+    }
+  ],
+  "CO": [
+    {
+      "id": 61,
+      "pergunta": "Qual é o principal foco da Contabilidade Gerencial (CO) em comparação com a Contabilidade Financeira (FI)?",
+      "alternativas": [
+        "Foco externo, para atender a requisitos legais e fiscais de relatórios.",
+        "Foco interno, para fornecer dados para decisões, otimização e monitoramento de processos.",
+        "Foco no registro de faturas de fornecedores e recebimentos de clientes.",
+        "Foco na gestão de contas bancárias, tesouraria e fluxo de caixa da empresa."
+      ],
+      "respostasCorretas": [
+        "Foco interno, para fornecer dados para decisões, otimização e monitoramento de processos."
+      ]
+    },
+    {
+      "id": 62,
+      "pergunta": "Qual objeto de controlling é usado para coletar custos indiretos de um departamento ou área de responsabilidade, como Marketing ou TI?",
+      "alternativas": [
+        "Elemento PEP (Projeto)",
+        "Centro de Custo",
+        "Ordem de Produção",
+        "Centro de Lucro"
+      ],
+      "respostasCorretas": ["Centro de Custo"]
+    },
+    {
+      "id": 63,
+      "pergunta": "Qual é a principal função do componente Controlling de Custos do Produto (CO-PC)?",
+      "alternativas": [
+        "Analisar a rentabilidade de diferentes segmentos do mercado externo.",
+        "Gerenciar o fluxo de caixa e as aplicações financeiras da empresa.",
+        "Calcular os custos de produção para um produto e definir seu preço padrão.",
+        "Realizar o processo de pagamento de faturas para os fornecedores de matéria-prima."
+      ],
+      "respostasCorretas": [
+        "Calcular os custos de produção para um produto e definir seu preço padrão."
+      ]
+    },
+    {
+      "id": 64,
+      "pergunta": "A Análise de Rentabilidade (CO-PA) coleta custos e receitas para analisar o resultado operacional de uma empresa com qual foco?",
+      "alternativas": [
+        "Foco externo no mercado.",
+        "Foco nos custos internos dos departamentos da empresa.",
+        "Foco nos ativos fixos da empresa e seus valores de depreciação.",
+        "Foco na folha de pagamento e nos custos com pessoal."
+      ],
+      "respostasCorretas": ["Foco externo no mercado."]
+    },
+    {
+      "id": 65,
+      "pergunta": "Qual tipo de lançamento é considerado um 'Custo Primário' em CO?",
+      "alternativas": [
+        "Uma alocação interna de custos entre dois diferentes centros de custo.",
+        "Uma despesa operacional originada em FI, como o pagamento de salários.",
+        "O cálculo da depreciação mensal de um ativo fixo da empresa.",
+        "A receita proveniente da venda de um produto acabado para um cliente."
+      ],
+      "respostasCorretas": [
+        "Uma despesa operacional originada em FI, como o pagamento de salários."
+      ]
+    },
+    {
+      "id": 66,
+      "pergunta": "O que é uma 'Ordem Interna' no SAP CO?",
+      "alternativas": [
+        "Um pedido de venda criado para um cliente que é do mesmo grupo empresarial.",
+        "Um objeto de custo para monitorar custos de um projeto ou evento por tempo limitado.",
+        "Uma ordem de compra para materiais de consumo, como material de escritório.",
+        "Um relatório detalhado das despesas de viagem de um funcionário."
+      ],
+      "respostasCorretas": [
+        "Um objeto de custo para monitorar custos de um projeto ou evento por tempo limitado."
+      ]
+    },
+    {
+      "id": 67,
+      "pergunta": "Qual é a finalidade de uma 'Hierarquia de Centros de Custo'?",
+      "alternativas": [
+        "Definir a sequência de aprovação para os pagamentos a fornecedores.",
+        "Uma estrutura que agrupa centros de custo, refletindo a estrutura organizacional.",
+        "Listar os salários de todos os funcionários alocados em cada centro de custo.",
+        "Mostrar o fluxo de materiais no processo produtivo da fábrica."
+      ],
+      "respostasCorretas": [
+        "Uma estrutura que agrupa centros de custo, refletindo a estrutura organizacional."
+      ]
+    },
+    {
+      "id": 68,
+      "pergunta": "O que é uma 'Alocação de Atividade' (Activity Allocation) em CO?",
+      "alternativas": [
+        "A transferência de dinheiro entre diferentes contas bancárias da empresa.",
+        "O processo de atribuir custos de uma atividade de um centro de custo para um receptor.",
+        "O registro de uma fatura de fornecedor para um serviço prestado à empresa.",
+        "A criação de um novo mestre de materiais no sistema para um produto."
+      ],
+      "respostasCorretas": [
+        "O processo de atribuir custos de uma atividade de um centro de custo para um receptor."
+      ]
+    },
+    {
+      "id": 69,
+      "pergunta": "No Cálculo de Custos do Produto, quais são os principais dados mestre de PP (Planejamento da Produção) utilizados para calcular os custos planejados?",
+      "alternativas": [
+        "Registro Info e Contrato de Compra",
+        "Dados do Cliente e Condições de Preço",
+        "Lista de Materiais (BOM) e Roteiro (Routing)",
+        "Centro de Custo e Centro de Lucro"
+      ],
+      "respostasCorretas": ["Lista de Materiais (BOM) e Roteiro (Routing)"]
+    },
+    {
+      "id": 70,
+      "pergunta": "Verdadeiro ou Falso: A Contabilidade de Centros de Lucro (PCA) tem como objetivo analisar a rentabilidade de áreas de responsabilidade internas, tratando-as como 'empresas dentro de uma empresa'.",
+      "alternativas": ["Verdadeiro", "Falso"],
+      "respostasCorretas": ["Verdadeiro"]
+    },
+    {
+      "id": 71,
+      "pergunta": "Qual é a principal unidade organizacional da Contabilidade Gerencial (CO)?",
+      "alternativas": [
+        "Empresa",
+        "Centro",
+        "Área de Contabilidade de Custos",
+        "Organização de Vendas"
+      ],
+      "respostasCorretas": ["Área de Contabilidade de Custos"]
+    },
+    {
+      "id": 72,
+      "pergunta": "O que é um 'Elemento PEP' (Plano da Estrutura do Projeto)?",
+      "alternativas": [
+        "Um tipo de conta do Razão específico para despesas com projetos.",
+        "Um objeto de atribuição de um projeto que coleta custos de uma atividade.",
+        "Um relatório de desempenho de vendas para produtos de um projeto.",
+        "O mestre de materiais para produtos semiacabados em um projeto."
+      ],
+      "respostasCorretas": [
+        "Um objeto de atribuição de um projeto que coleta custos de uma atividade."
+      ]
+    },
+    {
+      "id": 73,
+      "pergunta": "Qual método de alocação de custos transfere os custos de um centro de custo emissor para receptores usando a conta do Razão original (custo primário)?",
+      "alternativas": [
+        "Rateio (Assessment)",
+        "Distribuição (Distribution)",
+        "Liquidação (Settlement)",
+        "Apropriação (Top-Down Distribution)"
+      ],
+      "respostasCorretas": ["Distribuição (Distribution)"]
+    },
+    {
+      "id": 74,
+      "pergunta": "Qual método de alocação de custos agrupa os custos primários em uma conta de custo secundária para transferi-los a outros objetos de custo?",
+      "alternativas": [
+        "Rateio (Assessment)",
+        "Distribuição (Distribution)",
+        "Alocação de Atividade",
+        "Reapropriação"
+      ],
+      "respostasCorretas": ["Rateio (Assessment)"]
+    },
+    {
+      "id": 75,
+      "pergunta": "No SAP S/4HANA, é possível atribuir várias Empresas a uma única Área de Contabilidade de Custos para permitir o controlling interempresarial. Qual das seguintes opções é um pré-requisito para isso?",
+      "alternativas": [
+        "Todas as empresas devem estar localizadas no mesmo país.",
+        "Todas as empresas devem usar o mesmo plano de contas e variante de exercício fiscal.",
+        "Todas as empresas devem ter o mesmo número de funcionários.",
+        "Todas as empresas devem vender os mesmos tipos de produtos."
+      ],
+      "respostasCorretas": [
+        "Todas as empresas devem usar o mesmo plano de contas e variante de exercício fiscal."
+      ]
+    },
+    {
+      "id": 76,
+      "pergunta": "O que são 'Valores de Índice Estatístico' (Statistical Key Figures - SKF)?",
+      "alternativas": [
+        "São os preços de venda definidos para os produtos em uma lista de preços.",
+        "São valores não monetários (ex: nº de funcionários) usados como base para alocar custos.",
+        "São os saldos atualizados das contas bancárias da empresa.",
+        "São as quantidades exatas de cada material em estoque no depósito."
+      ],
+      "respostasCorretas": [
+        "São valores não monetários (ex: nº de funcionários) usados como base para alocar custos."
+      ]
+    },
+    {
+      "id": 77,
+      "pergunta": "Qual componente de CO é utilizado para analisar a rentabilidade de segmentos de mercado, como 'o que ganhamos com o produto A, vendido no país B, através do canal de distribuição C'?",
+      "alternativas": [
+        "Contabilidade de Centros de Custo (CO-OM-CCA)",
+        "Controlling de Custos do Produto (CO-PC)",
+        "Contabilidade de Centros de Lucro (EC-PCA)",
+        "Análise de Rentabilidade (CO-PA)"
+      ],
+      "respostasCorretas": ["Análise de Rentabilidade (CO-PA)"]
+    },
+    {
+      "id": 78,
+      "pergunta": "No processo de produção, quando um material é retirado do estoque para ser usado em uma ordem, que tipo de lançamento ocorre em CO?",
+      "alternativas": [
+        "Uma receita é lançada no centro de custo do armazém que forneceu o material.",
+        "Um custo real (débito) é lançado na Ordem de Produção que consumiu o material.",
+        "Um crédito é lançado na conta de vendas do produto que está sendo fabricado.",
+        "Nenhum lançamento ocorre em CO, apenas um lançamento de estoque em MM."
+      ],
+      "respostasCorretas": [
+        "Um custo real (débito) é lançado na Ordem de Produção que consumiu o material."
+      ]
+    },
+    {
+      "id": 79,
+      "pergunta": "O que é o processo de 'Liquidação' (Settlement) em CO?",
+      "alternativas": [
+        "O processo de pagamento final de uma fatura para um fornecedor de serviços.",
+        "A transferência periódica de custos de um objeto (ordem) para um ou mais receptores.",
+        "A aprovação de um relatório de despesas de viagem por um gerente de departamento.",
+        "O processo de encerramento do exercício fiscal na contabilidade financeira."
+      ],
+      "respostasCorretas": [
+        "A transferência periódica de custos de um objeto (ordem) para um ou mais receptores."
+      ]
+    },
+    {
+      "id": 80,
+      "pergunta": "Verdadeiro ou Falso: Um lançamento de despesa em FI, como uma doação, que não está diretamente relacionada ao negócio principal da empresa, gera um lançamento de 'Custo' em CO.",
+      "alternativas": ["Verdadeiro", "Falso"],
+      "respostasCorretas": ["Falso"]
+    }
+  ],
+  "PP": [
+    {
+      "id": 81,
+      "pergunta": "Quais são os quatro principais dados mestre utilizados no Planejamento da Produção (PP)?",
+      "alternativas": [
+        "Cliente, Fornecedor, Pedido de Compra e Fatura",
+        "Mestre de Materiais, Lista de Materiais, Centro de Trabalho e Roteiro",
+        "Centro de Custo, Centro de Lucro, Ordem Interna e Elemento PEP",
+        "Conta do Razão, Balanço, Depreciação e Ativo Fixo"
+      ],
+      "respostasCorretas": [
+        "Mestre de Materiais, Lista de Materiais, Centro de Trabalho e Roteiro"
+      ]
+    },
+    {
+      "id": 82,
+      "pergunta": "O que a 'Lista de Materiais' descreve?",
+      "alternativas": [
+        "A sequência exata de operações para fabricar um determinado produto.",
+        "Todos os custos diretos e indiretos associados à produção de um item.",
+        "A lista de todos os componentes e suas quantidades para produzir um material.",
+        "O local físico onde cada um dos materiais componentes são armazenados."
+      ],
+      "respostasCorretas": [
+        "A lista de todos os componentes e suas quantidades para produzir um material."
+      ]
+    },
+    {
+      "id": 83,
+      "pergunta": "Qual dado mestre define a sequência de operações ou atividades necessárias para produzir um material, especificando também o centro de trabalho e os tempos padrão?",
+      "alternativas": [
+        "Lista de Materiais (BOM)",
+        "Versão de Produção",
+        "Registro Info de Compras",
+        "Roteiro (Routing)"
+      ],
+      "respostasCorretas": ["Roteiro (Routing)"]
+    },
+    {
+      "id": 84,
+      "pergunta": "Qual é a principal função do MRP (Planejamento de Necessidades de Material)?",
+      "alternativas": [
+        "Gerar as faturas para os clientes após a entrega dos produtos acabados.",
+        "Calcular a folha de pagamento dos funcionários que trabalham na fábrica.",
+        "Garantir a disponibilidade de materiais, criando propostas de suprimento.",
+        "Monitorar a qualidade dos produtos acabados ao final da linha de produção."
+      ],
+      "respostasCorretas": [
+        "Garantir a disponibilidade de materiais, criando propostas de suprimento."
+      ]
+    },
+    {
+      "id": 85,
+      "pergunta": "Qual é a principal diferença entre uma 'Ordem Planejada' (Planned Order) e uma 'Ordem de Produção' (Production Order)?",
+      "alternativas": [
+        "A Ordem Planejada é para compras externas e a Ordem de Produção para vendas.",
+        "Não há diferença funcional, os dois termos são sinônimos no sistema.",
+        "A Ordem Planejada é uma proposta do MRP, enquanto a Ordem de Produção é um documento formal para execução.",
+        "A Ordem de Produção é criada antes do MRP e a Ordem Planejada é o resultado final."
+      ],
+      "respostasCorretas": [
+        "A Ordem Planejada é uma proposta do MRP, enquanto a Ordem de Produção é um documento formal para execução."
+      ]
+    },
+    {
+      "id": 86,
+      "pergunta": "No ciclo de execução da produção, qual etapa representa o consumo dos componentes do estoque para serem usados na ordem de produção?",
+      "alternativas": [
+        "Entrada de Mercadorias (Goods Receipt)",
+        "Confirmação (Confirmation)",
+        "Liberação da Ordem (Order Release)",
+        "Saída de Mercadorias (Goods Issue)"
+      ],
+      "respostasCorretas": ["Saída de Mercadorias (Goods Issue)"]
+    },
+    {
+      "id": 87,
+      "pergunta": "O que é uma 'Confirmação' (Confirmation) no processo de produção?",
+      "alternativas": [
+        "A aprovação de um pedido de compra de matéria-prima pelo gerente de compras.",
+        "O ato de confirmar o recebimento do pagamento do cliente pelo produto.",
+        "O registro do trabalho realizado em uma operação, como tempo e quantidade.",
+        "A confirmação de que um material está fisicamente disponível no estoque."
+      ],
+      "respostasCorretas": [
+        "O registro do trabalho realizado em uma operação, como tempo e quantidade."
+      ]
+    },
+    {
+      "id": 88,
+      "pergunta": "Qual é a diferença fundamental entre as estratégias de planejamento 'Make-to-Stock' (MTS) e 'Make-to-Order' (MTO)?",
+      "alternativas": [
+        "MTS é utilizada para produtos de baixo custo e MTO para produtos de alto custo.",
+        "MTS produz para estoque com base em previsão, enquanto MTO inicia a produção após a ordem do cliente.",
+        "MTS utiliza componentes importados e MTO utiliza apenas componentes nacionais.",
+        "MTS não requer a criação de ordens de produção, enquanto a estratégia MTO sim."
+      ],
+      "respostasCorretas": [
+        "MTS produz para estoque com base em previsão, enquanto MTO inicia a produção após a ordem do cliente."
+      ]
+    },
+    {
+      "id": 89,
+      "pergunta": "O que a 'Versão de Produção' (Production Version) conecta?",
+      "alternativas": [
+        "Um Cliente e um Fornecedor para um processo de subcontratação.",
+        "Uma Ordem de Produção e uma Ordem de Venda em um cenário Make-to-Order.",
+        "Uma Lista de Materiais (BOM) e um Roteiro para um material específico.",
+        "Um Centro de Custo e um Centro de Lucro para fins de contabilidade."
+      ],
+      "respostasCorretas": [
+        "Uma Lista de Materiais (BOM) e um Roteiro para um material específico."
+      ]
+    },
+    {
+      "id": 90,
+      "pergunta": "Qual passo do processo de execução permite que uma ordem de produção seja processada no chão de fábrica, possibilitando impressões e confirmações?",
+      "alternativas": [
+        "Criação da Ordem",
+        "Liberação da Ordem (Order Release)",
+        "Liquidação da Ordem",
+        "Cálculo de Custos"
+      ],
+      "respostasCorretas": ["Liberação da Ordem (Order Release)"]
+    },
+    {
+      "id": 91,
+      "pergunta": "As 'Necessidades Independentes Planejadas' (PIRs - Planned Independent Requirements) são usadas para representar qual tipo de demanda no sistema?",
+      "alternativas": [
+        "A demanda real proveniente de ordens de cliente já confirmadas.",
+        "A demanda dependente de componentes para uma ordem de produção específica.",
+        "A demanda prevista (forecast) para uma estratégia de produção para estoque (MTS).",
+        "A necessidade de manutenção preventiva de uma máquina da linha de produção."
+      ],
+      "respostasCorretas": [
+        "A demanda prevista (forecast) para uma estratégia de produção para estoque (MTS)."
+      ]
+    },
+    {
+      "id": 92,
+      "pergunta": "O que acontece na etapa de 'Entrada de Mercadorias' (Goods Receipt) ao final de uma ordem de produção?",
+      "alternativas": [
+        "Os componentes da ordem de produção são retirados do estoque de matéria-prima.",
+        "A ordem de produção é encerrada tecnicamente e arquivada pelo sistema.",
+        "O produto acabado é recebido no estoque, aumentando a quantidade disponível.",
+        "A fatura do produto fabricado é enviada automaticamente para o cliente."
+      ],
+      "respostasCorretas": [
+        "O produto acabado é recebido no estoque, aumentando a quantidade disponível."
+      ]
+    },
+    {
+      "id": 93,
+      "pergunta": "No Mestre de Materiais, em quais visões são mantidos os dados mais importantes para o MRP, como 'Tipo de MRP' e 'Tamanho do Lote'?",
+      "alternativas": [
+        "Dados Básicos 1 e 2",
+        "Visões de Vendas",
+        "Visões de MRP 1, 2, 3 e 4",
+        "Visões de Contabilidade"
+      ],
+      "respostasCorretas": ["Visões de MRP 1, 2, 3 e 4"]
+    },
+    {
+      "id": 94,
+      "pergunta": "Qual é a finalidade do 'Centro de Trabalho' (Work Center)? (Selecione todas as aplicáveis)",
+      "alternativas": [
+        "Definir uma localização na empresa onde uma operação de produção é realizada.",
+        "Manter as fórmulas para calcular custos, tempos de execução e capacidade.",
+        "Listar os materiais e componentes necessários para a produção.",
+        "Ser um objeto de custo para alocar custos da produção."
+      ],
+      "respostasCorretas": [
+        "Definir uma localização na empresa onde uma operação de produção é realizada.",
+        "Manter as fórmulas para calcular custos, tempos de execução e capacidade.",
+        "Ser um objeto de custo para alocar custos da produção."
+      ]
+    },
+    {
+      "id": 95,
+      "pergunta": "Durante a execução do MRP, o sistema gera dois tipos de propostas de suprimento. Quais são elas e para que servem?",
+      "alternativas": [
+        "Ordens de Venda (para clientes) e Cotações (para prospects)",
+        "Ordens Planejadas (produção interna) e Requisições de Compra (suprimento externo)",
+        "Faturas (para cobrança) e Notas de Crédito (para devoluções)",
+        "Ordens de Produção (para fabricação) e Ordens de Manutenção (para reparos)"
+      ],
+      "respostasCorretas": [
+        "Ordens Planejadas (produção interna) e Requisições de Compra (suprimento externo)"
+      ]
+    },
+    {
+      "id": 96,
+      "pergunta": "O que é 'Cálculo de Custos de Ordem de Produção'?",
+      "alternativas": [
+        "O cálculo do preço de venda final do produto para o cliente.",
+        "A determinação dos custos planejados, teóricos e reais da ordem.",
+        "A estimativa dos custos de transporte para entrega do produto.",
+        "O orçamento anual para o departamento de produção da empresa."
+      ],
+      "respostasCorretas": [
+        "A determinação dos custos planejados, teóricos e reais da ordem."
+      ]
+    },
+    {
+      "id": 97,
+      "pergunta": "Qual é a última etapa do ciclo de vida de uma ordem de produção, onde os custos reais acumulados na ordem são transferidos para um receptor (como o mestre de materiais ou um centro de custo)?",
+      "alternativas": [
+        "Liberação da Ordem",
+        "Entrada de Mercadorias",
+        "Confirmação",
+        "Liquidação da Ordem (Settlement)"
+      ],
+      "respostasCorretas": ["Liquidação da Ordem (Settlement)"]
+    },
+    {
+      "id": 98,
+      "pergunta": "Verdadeiro ou Falso: Um único Centro de Trabalho pode ser usado em múltiplos Roteiros.",
+      "alternativas": ["Verdadeiro", "Falso"],
+      "respostasCorretas": ["Verdadeiro"]
+    },
+    {
+      "id": 99,
+      "pergunta": "Para qual finalidade o app SAP Fiori 'Monitorar Ordens de Produção ou de Processo' é utilizado?",
+      "alternativas": [
+        "Apenas para criar novas ordens de produção com base em modelos pré-definidos.",
+        "Para obter uma visão geral do status, identificar problemas e tomar ações corretivas.",
+        "Para calcular a folha de pagamento dos operadores de máquina da linha de produção.",
+        "Para criar desenhos técnicos de novos produtos a serem fabricados pela empresa."
+      ],
+      "respostasCorretas": [
+        "Para obter uma visão geral do status, identificar problemas e tomar ações corretivas."
+      ]
+    },
+    {
+      "id": 100,
+      "pergunta": "Qual das seguintes opções NÃO é um tipo de dado de tempo padrão mantido em uma operação de um Roteiro?",
+      "alternativas": [
+        "Tempo de preparação (Setup time)",
+        "Tempo de máquina (Machine time)",
+        "Tempo de mão de obra (Labor time)",
+        "Tempo de espera do cliente (Customer waiting time)"
+      ],
+      "respostasCorretas": [
+        "Tempo de espera do cliente (Customer waiting time)"
+      ]
+    }
+  ],
+  "PM": [
+    {
+      "id": 101,
+      "pergunta": "Quais são os três principais dados mestre na Gestão de Ativos (Manutenção da Planta)?",
+      "alternativas": [
+        "Cliente, Fornecedor e Material",
+        "Centro de Custo, Ordem Interna e Centro de Lucro",
+        "Local de Instalação, Equipamento e Lista Técnica (BOM)",
+        "Ordem de Venda, Entrega e Fatura"
+      ],
+      "respostasCorretas": [
+        "Local de Instalação, Equipamento e Lista Técnica (BOM)"
+      ]
+    },
+    {
+      "id": 102,
+      "pergunta": "O que um 'Local de Instalação' representa na estrutura do SAP PM?",
+      "alternativas": [
+        "Um objeto individual e físico que deve ser mantido de forma independente.",
+        "Uma estrutura hierárquica que representa os locais onde as tarefas são executadas.",
+        "A lista de todas as peças de reposição necessárias para um equipamento.",
+        "Um documento que solicita um serviço de manutenção corretiva no sistema."
+      ],
+      "respostasCorretas": [
+        "Uma estrutura hierárquica que representa os locais onde as tarefas são executadas."
+      ]
+    },
+    {
+      "id": 103,
+      "pergunta": "Qual dado mestre representa um objeto físico individual que deve ser mantido de forma independente (por exemplo, uma bomba, um motor, um veículo)?",
+      "alternativas": [
+        "Local de Instalação",
+        "Lista Técnica (BOM)",
+        "Equipamento",
+        "Centro de Trabalho"
+      ],
+      "respostasCorretas": ["Equipamento"]
+    },
+    {
+      "id": 104,
+      "pergunta": "Qual é a principal finalidade da 'Lista Técnica de Manutenção' (Maintenance BOM)?",
+      "alternativas": [
+        "Definir a localização exata de um equipamento dentro da estrutura da planta.",
+        "Descrever todas as peças de reposição que compõem um objeto técnico.",
+        "Agendar as datas exatas para a execução da manutenção preventiva.",
+        "Calcular os custos totais de uma parada de manutenção planejada."
+      ],
+      "respostasCorretas": [
+        "Descrever todas as peças de reposição que compõem um objeto técnico."
+      ]
+    },
+    {
+      "id": 105,
+      "pergunta": "Qual documento é criado para notificar o departamento de manutenção sobre uma condição anormal ou defeito em um objeto técnico?",
+      "alternativas": [
+        "Ordem de Manutenção",
+        "Nota PM",
+        "Requisição de Compra",
+        "Confirmação de Atividade"
+      ],
+      "respostasCorretas": ["Nota PM"]
+    },
+    {
+      "id": 106,
+      "pergunta": "Qual documento é usado para planejar detalhadamente, executar e controlar os custos de uma medida de manutenção?",
+      "alternativas": [
+        "Nota PM",
+        "Plano de Manutenção",
+        "Ordem de Manutenção",
+        "Lista de Tarefas"
+      ],
+      "respostasCorretas": ["Ordem de Manutenção"]
+    },
+    {
+      "id": 107,
+      "pergunta": "No processo de Manutenção Corretiva, qual é a sequência de etapas mais comum?",
+      "alternativas": [
+        "Ordem → Nota → Execução → Conclusão",
+        "Nota → Ordem → Liberação → Execução → Conclusão Técnica",
+        "Execução → Conclusão → Nota → Ordem",
+        "Nota → Conclusão Técnica → Ordem → Liberação"
+      ],
+      "respostasCorretas": [
+        "Nota → Ordem → Liberação → Execução → Conclusão Técnica"
+      ]
+    },
+    {
+      "id": 108,
+      "pergunta": "O que significa a 'Liberação' (Release) de uma Ordem de Manutenção?",
+      "alternativas": [
+        "Significa que a ordem foi concluída e todos os seus custos foram liquidados.",
+        "É a aprovação da ordem, permitindo que os trabalhos comecem e os custos sejam lançados.",
+        "É a criação da nota de manutenção que descreve o problema a ser resolvido.",
+        "É o arquivamento da ordem de manutenção após sua conclusão e liquidação."
+      ],
+      "respostasCorretas": [
+        "É a aprovação da ordem, permitindo que os trabalhos comecem e os custos sejam lançados."
+      ]
+    },
+    {
+      "id": 109,
+      "pergunta": "O que é um 'Plano de Manutenção'?",
+      "alternativas": [
+        "Um documento transacional para registrar um defeito inesperado em um ativo.",
+        "Uma lista de todos os equipamentos e locais de instalação de uma fábrica.",
+        "Um dado mestre que descreve as datas e o escopo das tarefas preventivas.",
+        "A ordem de serviço utilizada para reparos emergenciais e não planejados."
+      ],
+      "respostasCorretas": [
+        "Um dado mestre que descreve as datas e o escopo das tarefas preventivas."
+      ]
+    },
+    {
+      "id": 110,
+      "pergunta": "Qual dado mestre descreve a sequência de etapas de uma tarefa de manutenção recorrente?",
+      "alternativas": [
+        "Catálogo de Avarias",
+        "Lista Técnica (BOM)",
+        "Lista de Tarefas de Manutenção",
+        "Centro de Trabalho"
+      ],
+      "respostasCorretas": ["Lista de Tarefas de Manutenção"]
+    },
+    {
+      "id": 111,
+      "pergunta": "Que tipo de manutenção é acionada com base em contadores, como horas de operação ou quilômetros rodados?",
+      "alternativas": [
+        "Manutenção Corretiva",
+        "Manutenção Baseada no Tempo",
+        "Manutenção Baseada no Desempenho",
+        "Manutenção de Avaria"
+      ],
+      "respostasCorretas": ["Manutenção Baseada no Desempenho"]
+    },
+    {
+      "id": 112,
+      "pergunta": "Qual app Fiori é usado como ponto central para técnicos de manutenção visualizarem e executarem suas ordens e operações?",
+      "alternativas": [
+        "Administrar Ordens de Compra",
+        "Executar Trabalhos de Manutenção",
+        "Criar Fatura de Cliente",
+        "Analisar Centros de Custo"
+      ],
+      "respostasCorretas": ["Executar Trabalhos de Manutenção"]
+    },
+    {
+      "id": 113,
+      "pergunta": "A 'Conclusão Técnica' (TECO) de uma ordem de manutenção significa que:",
+      "alternativas": [
+        "O trabalho foi concluído, a ordem sai da carga de trabalho, mas ainda pode receber custos.",
+        "A ordem foi financeiramente encerrada e não pode mais receber nenhum tipo de custo.",
+        "A ordem foi cancelada pelo planejador antes do início de qualquer trabalho.",
+        "A nota PM associada à ordem de manutenção foi criada e salva no sistema."
+      ],
+      "respostasCorretas": [
+        "O trabalho foi concluído, a ordem sai da carga de trabalho, mas ainda pode receber custos."
+      ]
+    },
+    {
+      "id": 114,
+      "pergunta": "O que acontece na etapa de 'Liquidação da Ordem' (Order Settlement) no ciclo da ordem de manutenção?",
+      "alternativas": [
+        "O técnico de manutenção confirma as horas que foram trabalhadas na ordem.",
+        "As peças de reposição necessárias são solicitadas ao fornecedor via requisição.",
+        "Os custos reais da ordem são transferidos para um ou mais receptores de custo.",
+        "O plano de manutenção preventiva é criado para o objeto técnico em questão."
+      ],
+      "respostasCorretas": [
+        "Os custos reais da ordem são transferidos para um ou mais receptores de custo."
+      ]
+    },
+    {
+      "id": 115,
+      "pergunta": "Qual objeto de dados mestre representa as capacidades (pessoas ou máquinas) que realizam as tarefas de manutenção?",
+      "alternativas": [
+        "Centro de Planejamento da Manutenção",
+        "Local de Instalação",
+        "Centro de Trabalho de Manutenção",
+        "Grupo de Planejamento"
+      ],
+      "respostasCorretas": ["Centro de Trabalho de Manutenção"]
+    },
+    {
+      "id": 116,
+      "pergunta": "Qual das seguintes opções NÃO é um tipo de Manutenção Preventiva?",
+      "alternativas": [
+        "Manutenção baseada no tempo",
+        "Manutenção baseada no desempenho (contadores)",
+        "Manutenção baseada na condição",
+        "Manutenção baseada na intuição"
+      ],
+      "respostasCorretas": ["Manutenção baseada na intuição"]
+    },
+    {
+      "id": 117,
+      "pergunta": "Verdadeiro ou Falso: Um equipamento pode ser instalado em um local de instalação, permitindo o rastreamento de seu histórico de instalações.",
+      "alternativas": ["Verdadeiro", "Falso"],
+      "respostasCorretas": ["Verdadeiro"]
+    },
+    {
+      "id": 118,
+      "pergunta": "No contexto do SAP PM, o que a integração com o módulo MM (Administração de Materiais) permite fazer?",
+      "alternativas": [
+        "Vender produtos acabados e serviços de manutenção para clientes externos.",
+        "Planejar a disponibilidade de peças de reposição e criar reservas ou requisições.",
+        "Calcular a depreciação mensal de um equipamento com base em sua vida útil.",
+        "Realizar o processo de recrutamento e contratação de novos técnicos de manutenção."
+      ],
+      "respostasCorretas": [
+        "Planejar a disponibilidade de peças de reposição e criar reservas ou requisições."
+      ]
+    },
+    {
+      "id": 119,
+      "pergunta": "Qual app analítico Fiori permite aos gerentes obter uma visão geral dos custos de manutenção, analisar ordens em aberto e monitorar o status dos trabalhos?",
+      "alternativas": [
+        "Análise de Rentabilidade",
+        "Síntese da Manutenção",
+        "Balanço/DRE",
+        "Fluxo de Caixa"
+      ],
+      "respostasCorretas": ["Síntese da Manutenção"]
+    },
+    {
+      "id": 120,
+      "pergunta": "O que acontece quando uma 'Retirada de material' (Goods Issue) é lançada para uma ordem de manutenção?",
+      "alternativas": [
+        "O custo do material é creditado na ordem de manutenção como uma receita.",
+        "O estoque é reduzido (MM) e o custo real do material é debitado na ordem (CO).",
+        "Uma fatura é gerada automaticamente para o fornecedor da peça de reposição.",
+        "A ordem de manutenção é concluída tecnicamente (TECO) de forma automática."
+      ],
+      "respostasCorretas": [
+        "O estoque é reduzido (MM) e o custo real do material é debitado na ordem (CO)."
+      ]
+    }
+  ],
+  "QM": [
+    {
+      "id": 121,
+      "pergunta": "Qual é o objeto central no processo de Administração da Qualidade que representa uma solicitação para inspecionar um lote específico de material?",
+      "alternativas": [
+        "Nota QM",
+        "Ordem de Manutenção",
+        "Lote de Inspeção",
+        "Ordem de Produção"
+      ],
+      "respostasCorretas": ["Lote de Inspeção"]
+    },
+    {
+      "id": 122,
+      "pergunta": "Quais são as três etapas principais do processo de inspeção da qualidade?",
+      "alternativas": [
+        "Planejamento, Compra e Venda",
+        "Criação do Lote, Registro de Resultados e Decisão de Utilização",
+        "Criação da Nota, Liberação da Ordem e Confirmação",
+        "Entrada, Transferência de Estoque e Saída de Mercadorias"
+      ],
+      "respostasCorretas": [
+        "Criação do Lote, Registro de Resultados e Decisão de Utilização"
+      ]
+    },
+    {
+      "id": 123,
+      "pergunta": "Qual dado mestre do QM define EM DETALHE o que deve ser inspecionado (ex: temperatura, cor, pH)?",
+      "alternativas": [
+        "Plano de Controle",
+        "Procedimento de Amostragem",
+        "Grupo de Códigos",
+        "Característica Mestre de Controle"
+      ],
+      "respostasCorretas": ["Característica Mestre de Controle"]
+    },
+    {
+      "id": 124,
+      "pergunta": "Para que serve um 'Plano de Controle' (Inspection Plan)?",
+      "alternativas": [
+        "Para descrever como uma inspeção deve ser realizada, especificando características e métodos.",
+        "Para listar todos os defeitos possíveis que podem ser encontrados em um material.",
+        "Para registrar os custos associados a uma inspeção de qualidade específica.",
+        "Para agendar a data e o responsável pela próxima auditoria de qualidade."
+      ],
+      "respostasCorretas": [
+        "Para descrever como uma inspeção deve ser realizada, especificando características e métodos."
+      ]
+    },
+    {
+      "id": 125,
+      "pergunta": "O que a 'Decisão de Utilização' (Usage Decision - UD) determina ao final de uma inspeção?",
+      "alternativas": [
+        "O custo total do material que foi inspecionado pelo departamento de qualidade.",
+        "A data da próxima compra do material, caso o lote seja aprovado.",
+        "Se o lote é aceito ou rejeitado, acionando ações como movimentos de estoque.",
+        "O nome do inspetor que foi responsável pela execução dos testes."
+      ],
+      "respostasCorretas": [
+        "Se o lote é aceito ou rejeitado, acionando ações como movimentos de estoque."
+      ]
+    },
+    {
+      "id": 126,
+      "pergunta": "Qual documento é utilizado para registrar um problema ou desvio de qualidade, seja ele interno, de um fornecedor ou uma reclamação de cliente?",
+      "alternativas": [
+        "Ordem de Venda",
+        "Lote de Inspeção",
+        "Nota QM",
+        "Documento Contábil"
+      ],
+      "respostasCorretas": ["Nota QM"]
+    },
+    {
+      "id": 127,
+      "pergunta": "Qual é a função do 'Registro Info da Qualidade' na integração QM-MM?",
+      "alternativas": [
+        "Definir o preço de compra do material para um fornecedor específico.",
+        "Gerenciar a relação de qualidade para uma combinação material/fornecedor.",
+        "Listar todos os materiais que já foram comprados de um determinado fornecedor.",
+        "É um relatório detalhado de todos os defeitos encontrados em materiais de um fornecedor."
+      ],
+      "respostasCorretas": [
+        "Gerenciar a relação de qualidade para uma combinação material/fornecedor."
+      ]
+    },
+    {
+      "id": 128,
+      "pergunta": "O que um 'Procedimento de Amostragem' (Sampling Procedure) define?",
+      "alternativas": [
+        "Como os resultados da inspeção de qualidade devem ser registrados no sistema.",
+        "As características de controle que devem ser inspecionadas em um material.",
+        "As regras para determinar o tamanho da amostra a ser inspecionada de um lote.",
+        "A localização física da amostra no depósito para fins de rastreabilidade."
+      ],
+      "respostasCorretas": [
+        "As regras para determinar o tamanho da amostra a ser inspecionada de um lote."
+      ]
+    },
+    {
+      "id": 129,
+      "pergunta": "Qual das seguintes ações pode criar um lote de inspeção automaticamente? (Selecione todas as aplicáveis)",
+      "alternativas": [
+        "Uma entrada de mercadorias para um pedido de compra (MM).",
+        "Uma confirmação final de uma ordem de produção (PP).",
+        "Uma devolução de cliente (SD).",
+        "O envio de um e-mail para o departamento de qualidade."
+      ],
+      "respostasCorretas": [
+        "Uma entrada de mercadorias para um pedido de compra (MM).",
+        "Uma confirmação final de uma ordem de produção (PP).",
+        "Uma devolução de cliente (SD)."
+      ]
+    },
+    {
+      "id": 130,
+      "pergunta": "Para que são usados os 'Grupos de Códigos' e 'Códigos' nos Catálogos do QM?",
+      "alternativas": [
+        "Para definir os preços de compra e venda dos materiais inspecionados.",
+        "Para padronizar a descrição de defeitos, causas e decisões, facilitando a análise.",
+        "Para atribuir perfis de autorização e permissões de usuário no sistema.",
+        "Para criar a estrutura organizacional do departamento de qualidade."
+      ],
+      "respostasCorretas": [
+        "Para padronizar a descrição de defeitos, causas e decisões, facilitando a análise."
+      ]
+    },
+    {
+      "id": 131,
+      "pergunta": "No Mestre de Materiais, qual visão deve ser ativada para que um material seja relevante para os processos de QM?",
+      "alternativas": [
+        "Visão de Compras",
+        "Visão de Vendas",
+        "Visão de Administração da Qualidade",
+        "Visão de Contabilidade"
+      ],
+      "respostasCorretas": ["Visão de Administração da Qualidade"]
+    },
+    {
+      "id": 132,
+      "pergunta": "O que é um 'Certificado de Qualidade'?",
+      "alternativas": [
+        "O diploma de formação do inspetor de qualidade responsável pela análise.",
+        "Um documento que certifica que um material atende a requisitos de qualidade.",
+        "A licença de software necessária para utilizar o módulo de SAP QM.",
+        "Um relatório interno que detalha todos os custos do departamento de qualidade."
+      ],
+      "respostasCorretas": [
+        "Um documento que certifica que um material atende a requisitos de qualidade."
+      ]
+    },
+    {
+      "id": 133,
+      "pergunta": "Qual a principal diferença entre uma característica de controle 'quantitativa' e 'qualitativa'?",
+      "alternativas": [
+        "Quantitativa é usada para produtos líquidos e qualitativa para produtos sólidos.",
+        "Quantitativa envolve medição com valores, enquanto qualitativa é uma avaliação por atributos.",
+        "Quantitativa é um processo de inspeção mais caro e demorado que a qualitativa.",
+        "Não há diferença funcional, os termos são intercambiáveis no sistema SAP."
+      ],
+      "respostasCorretas": [
+        "Quantitativa envolve medição com valores, enquanto qualitativa é uma avaliação por atributos."
+      ]
+    },
+    {
+      "id": 134,
+      "pergunta": "Uma Nota QM pode acionar 'Ações Subsequentes'. Qual das seguintes opções é uma ação subsequente válida?",
+      "alternativas": [
+        "Enviar um e-mail de feliz aniversário para o contato do fornecedor.",
+        "Criar uma Ordem de Manutenção (PM) para consertar um equipamento defeituoso.",
+        "Aumentar o preço de venda do produto para compensar as perdas de qualidade.",
+        "Publicar uma vaga para contratar um novo gerente para o departamento de qualidade."
+      ],
+      "respostasCorretas": [
+        "Criar uma Ordem de Manutenção (PM) para consertar um equipamento defeituoso."
+      ]
+    },
+    {
+      "id": 135,
+      "pergunta": "Qual é a função do 'Nível Dinâmico de Qualidade' (Dynamic Modification Rule)?",
+      "alternativas": [
+        "Mudar o preço do material de forma dinâmica com base na qualidade do lote.",
+        "Ajustar o rigor da inspeção com base no histórico de qualidade do fornecedor.",
+        "Alterar dinamicamente o inspetor responsável pela análise de um material.",
+        "Modificar o local de armazenamento do material com base nos resultados da inspeção."
+      ],
+      "respostasCorretas": [
+        "Ajustar o rigor da inspeção com base no histórico de qualidade do fornecedor."
+      ]
+    },
+    {
+      "id": 136,
+      "pergunta": "O que acontece com o estoque (MM) quando uma Decisão de Utilização (UD) é tomada para 'Rejeitar' um lote de inspeção originado de uma entrada de mercadorias?",
+      "alternativas": [
+        "O estoque é automaticamente movido para o depósito de utilização livre.",
+        "Um lançamento é proposto para mover a quantidade para o 'Estoque Bloqueado'.",
+        "O valor do estoque é dobrado no mestre de materiais como uma penalidade.",
+        "Nada acontece com o estoque, a decisão de utilização é apenas informativa."
+      ],
+      "respostasCorretas": [
+        "Um lançamento é proposto para mover a quantidade para o 'Estoque Bloqueado'."
+      ]
+    },
+    {
+      "id": 137,
+      "pergunta": "Verdadeiro ou Falso: Um Plano de Controle é obrigatório para que um lote de inspeção seja criado com especificações detalhadas (características, métodos, etc.).",
+      "alternativas": ["Verdadeiro", "Falso"],
+      "respostasCorretas": ["Verdadeiro"]
+    },
+    {
+      "id": 138,
+      "pergunta": "Para que serve a 'Gestão de Auditoria' no SAP QM?",
+      "alternativas": [
+        "Para auditar exclusivamente as transações financeiras da empresa.",
+        "Para planejar, executar e monitorar auditorias de qualidade, processo ou fornecedores.",
+        "Para verificar o histórico de login e as transações executadas pelos usuários.",
+        "Para criar cotações e contratar serviços externos de empresas de auditoria."
+      ],
+      "respostasCorretas": [
+        "Para planejar, executar e monitorar auditorias de qualidade, processo ou fornecedores."
+      ]
+    },
+    {
+      "id": 139,
+      "pergunta": "Qual app Fiori é usado para tomar a decisão final sobre um lote de inspeção (aceitar/rejeitar)?",
+      "alternativas": [
+        "Registrar Resultados da Inspeção",
+        "Processar Decisão de Utilização",
+        "Monitorar Lotes de Inspeção",
+        "Criar Nota de Qualidade"
+      ],
+      "respostasCorretas": ["Processar Decisão de Utilização"]
+    },
+    {
+      "id": 140,
+      "pergunta": "A integração do QM com o SD (Vendas e Distribuição) permite realizar qual tipo de atividade?",
+      "alternativas": [
+        "Criar pedidos de compra para materiais de embalagem para entrega.",
+        "Gerar inspeções para entregas e devoluções, e criar certificados de qualidade.",
+        "Calcular os custos de produção dos materiais que serão vendidos aos clientes.",
+        "Realizar o processo de recrutamento e contratação de novos vendedores."
+      ],
+      "respostasCorretas": [
+        "Gerar inspeções para entregas e devoluções, e criar certificados de qualidade."
+      ]
+    }
+  ],
+  "HCM": [
+    {
+      "id": 141,
+      "pergunta": "Qual subcomponente do SAP HCM é responsável por mapear a estrutura hierárquica da empresa, incluindo unidades organizacionais, funções e posições?",
+      "alternativas": [
+        "Administração de Pessoal (PA)",
+        "Gestão de Tempos (TM)",
+        "Folha de Pagamento (PY)",
+        "Gerenciamento Organizacional (OM)"
+      ],
+      "respostasCorretas": ["Gerenciamento Organizacional (OM)"]
+    },
+    {
+      "id": 142,
+      "pergunta": "Na Administração de Pessoal (PA), as informações dos empregados são armazenadas em telas de entrada de dados agrupadas por assunto. Como são chamadas essas telas?",
+      "alternativas": ["Catálogos", "Infotipos", "Transações", "Workflows"],
+      "respostasCorretas": ["Infotipos"]
+    },
+    {
+      "id": 143,
+      "pergunta": "Qual é a principal diferença entre uma 'Função' e uma 'Posição' no Gerenciamento Organizacional?",
+      "alternativas": [
+        "Função é uma instância específica de um cargo, enquanto Posição é uma descrição genérica.",
+        "Função é uma classificação geral, enquanto Posição é uma instância específica.",
+        "Não há diferença conceitual, os dois termos são intercambiáveis no sistema.",
+        "Função descreve o local físico de trabalho e Posição descreve a faixa salarial."
+      ],
+      "respostasCorretas": [
+        "Função é uma classificação geral, enquanto Posição é uma instância específica."
+      ]
+    },
+    {
+      "id": 144,
+      "pergunta": "O que é uma 'Medida Pessoal' (Personnel Action) no SAP HCM?",
+      "alternativas": [
+        "Um relatório detalhado sobre o desempenho de um empregado específico.",
+        "Uma sequência de infotipos para executar um processo como 'Contratação' ou 'Rescisão'.",
+        "O cálculo do salário mensal e dos benefícios de um empregado.",
+        "Uma solicitação de férias ou licença médica feita pelo funcionário."
+      ],
+      "respostasCorretas": [
+        "Uma sequência de infotipos para executar um processo como 'Contratação' ou 'Rescisão'."
+      ]
+    },
+    {
+      "id": 145,
+      "pergunta": "Qual componente do HCM é responsável por registrar presenças, ausências, horas extras e avaliar os dados de tempo dos empregados?",
+      "alternativas": [
+        "Desenvolvimento de Pessoal (PD)",
+        "Recrutamento (RC)",
+        "Gestão de Tempos (TM)",
+        "Gerenciamento Organizacional (OM)"
+      ],
+      "respostasCorretas": ["Gestão de Tempos (TM)"]
+    },
+    {
+      "id": 146,
+      "pergunta": "Qual é o principal objetivo do processo de 'Folha de Pagamento' (Payroll - PY)?",
+      "alternativas": [
+        "Apenas registrar as horas trabalhadas e as ausências dos funcionários.",
+        "Calcular a remuneração de cada empregado em um período.",
+        "Avaliar o desempenho dos funcionários para determinar promoções e bônus.",
+        "Criar a estrutura de cargos e salários da empresa para o próximo ano fiscal."
+      ],
+      "respostasCorretas": [
+        "Calcular a remuneração de cada empregado em um período."
+      ]
+    },
+    {
+      "id": 147,
+      "pergunta": "O que são os portais 'Employee Self-Service' (ESS) e 'Manager Self-Service' (MSS)?",
+      "alternativas": [
+        "Módulos utilizados exclusivamente para o cálculo de impostos da folha de pagamento.",
+        "Ferramentas para o administrador do sistema configurar o módulo HCM.",
+        "Interfaces que permitem aos empregados e gerentes acessarem e manterem seus dados.",
+        "Relatórios financeiros para a diretoria com os custos de pessoal."
+      ],
+      "respostasCorretas": [
+        "Interfaces que permitem aos empregados e gerentes acessarem e manterem seus dados."
+      ]
+    },
+    {
+      "id": 148,
+      "pergunta": "Qual componente do HCM lida com todo o processo de atração e seleção de candidatos, desde a publicação da vaga até a contratação?",
+      "alternativas": [
+        "Gestão de Tempos (TM)",
+        "Recrutamento",
+        "Folha de Pagamento (PY)",
+        "Gerenciamento Organizacional (OM)"
+      ],
+      "respostasCorretas": ["Recrutamento"]
+    },
+    {
+      "id": 149,
+      "pergunta": "O que a ferramenta CATS (Cross-Application Time Sheet) permite que os empregados façam?",
+      "alternativas": [
+        "Visualizar e imprimir o seu holerite (recibo de pagamento) mensal.",
+        "Registrar horas de trabalho e atribuí-las a diferentes objetos de custo (ex: projetos).",
+        "Solicitar um aumento de salário para ser avaliado pelo seu gestor direto.",
+        "Avaliar anonimamente o desempenho de seus colegas de equipe e gestores."
+      ],
+      "respostasCorretas": [
+        "Registrar horas de trabalho e atribuí-las a diferentes objetos de custo (ex: projetos)."
+      ]
+    },
+    {
+      "id": 150,
+      "pergunta": "No Desenvolvimento de Pessoal (PD), qual ferramenta é usada para comparar os requisitos de uma posição com as qualificações de um empregado?",
+      "alternativas": [
+        "O Plano de Contas da empresa",
+        "O Perfil de Qualificações",
+        "O Calendário de Fábrica",
+        "A Estrutura de Balanço"
+      ],
+      "respostasCorretas": ["O Perfil de Qualificações"]
+    },
+    {
+      "id": 151,
+      "pergunta": "A integração entre a Folha de Pagamento (PY) e a Contabilidade Financeira (FI) garante que:",
+      "alternativas": [
+        "As horas trabalhadas por cada funcionário sejam aprovadas pelo seu gerente.",
+        "Os resultados da folha sejam lançados automaticamente nas contas contábeis corretas.",
+        "Novos funcionários sejam adicionados à estrutura organizacional da empresa.",
+        "As vagas de emprego em aberto sejam publicadas no site da empresa."
+      ],
+      "respostasCorretas": [
+        "Os resultados da folha sejam lançados automaticamente nas contas contábeis corretas."
+      ]
+    },
+    {
+      "id": 152,
+      "pergunta": "O que é um 'Plano de Horários de Trabalho' (Work Schedule) na Gestão de Tempos?",
+      "alternativas": [
+        "Um registro de todos os atrasos e saídas antecipadas de um funcionário.",
+        "Define os dias de trabalho, folgas e horários planejados para um grupo de empregados.",
+        "O formulário oficial da empresa para a solicitação de férias e licenças.",
+        "A lista de todos os feriados nacionais e regionais para um determinado ano."
+      ],
+      "respostasCorretas": [
+        "Define os dias de trabalho, folgas e horários planejados para um grupo de empregados."
+      ]
+    },
+    {
+      "id": 153,
+      "pergunta": "Qual das seguintes opções é um exemplo de dado mestre da Administração de Pessoal (PA)?",
+      "alternativas": [
+        "O faturamento total da empresa no último trimestre fiscal.",
+        "O endereço, dados bancários e dependentes de um empregado.",
+        "O número de uma ordem de produção para um produto específico.",
+        "O saldo de uma conta de estoque de matéria-prima no depósito."
+      ],
+      "respostasCorretas": [
+        "O endereço, dados bancários e dependentes de um empregado."
+      ]
+    },
+    {
+      "id": 154,
+      "pergunta": "O que o 'Princípio da Herança' no Gerenciamento Organizacional significa?",
+      "alternativas": [
+        "Que os funcionários mais antigos herdam as posições de maior prestígio na empresa.",
+        "Que objetos de nível inferior herdam características do objeto de nível superior.",
+        "Que o salário de um novo funcionário é herdado de seu antecessor no cargo.",
+        "Que as regras de férias e benefícios são herdadas do ano anterior sem alterações."
+      ],
+      "respostasCorretas": [
+        "Que objetos de nível inferior herdam características do objeto de nível superior."
+      ]
+    },
+    {
+      "id": 155,
+      "pergunta": "Qual processo de HCM é responsável por calcular o valor do benefício de vale-transporte a ser pago ou descontado do empregado?",
+      "alternativas": [
+        "Recrutamento",
+        "Gestão de Tempos",
+        "Folha de Pagamento",
+        "Desenvolvimento de Pessoal"
+      ],
+      "respostasCorretas": ["Folha de Pagamento"]
+    },
+    {
+      "id": 156,
+      "pergunta": "O que é um 'Catálogo de Qualificações'?",
+      "alternativas": [
+        "Um catálogo com todos os produtos vendidos pela empresa e seus preços.",
+        "Uma lista de todos os cursos de treinamento disponíveis para os funcionários.",
+        "Uma lista estruturada de todas as qualificações e habilidades relevantes para a empresa.",
+        "Um diretório de fornecedores que foram qualificados pelo departamento de compras."
+      ],
+      "respostasCorretas": [
+        "Uma lista estruturada de todas as qualificações e habilidades relevantes para a empresa."
+      ]
+    },
+    {
+      "id": 157,
+      "pergunta": "Verdadeiro ou Falso: Um empregado só pode ocupar uma única Posição, mas uma Posição pode ser ocupada por múltiplos empregados (se o % de ocupação for < 100% para cada).",
+      "alternativas": ["Verdadeiro", "Falso"],
+      "respostasCorretas": ["Verdadeiro"]
+    },
+    {
+      "id": 158,
+      "pergunta": "Qual é a principal função da 'Avaliação de Tempos'?",
+      "alternativas": [
+        "Aprovar os relatórios de despesas de viagem dos funcionários.",
+        "Calcular os salários base de todos os funcionários da empresa.",
+        "Processar apontamentos para formar saldos, calcular horas extras e verificar regras.",
+        "Avaliar a performance do empregado com base em sua pontualidade e assiduidade."
+      ],
+      "respostasCorretas": [
+        "Processar apontamentos para formar saldos, calcular horas extras e verificar regras."
+      ]
+    },
+    {
+      "id": 159,
+      "pergunta": "A integração de HCM com CO (Contabilidade Gerencial) é crucial para qual processo?",
+      "alternativas": [
+        "Para atribuir os custos de pessoal aos objetos de custo corretos (ex: Centros de Custo).",
+        "Para criar ordens de venda para serviços prestados por funcionários.",
+        "Para gerenciar o estoque de materiais de escritório usados pelos departamentos.",
+        "Para realizar o pagamento das faturas de fornecedores de benefícios."
+      ],
+      "respostasCorretas": [
+        "Para atribuir os custos de pessoal aos objetos de custo corretos (ex: Centros de Custo)."
+      ]
+    },
+    {
+      "id": 160,
+      "pergunta": "Qual infotipo fundamental armazena a atribuição de um empregado à estrutura da empresa (Empresa, Área de pessoal, Centro de custo, Posição)?",
+      "alternativas": [
+        "Infotipo 0002 (Dados Pessoais)",
+        "Infotipo 0008 (Vencimentos Básicos)",
+        "Infotipo 0001 (Atribuição Organizacional)",
+        "Infotipo 0006 (Endereços)"
+      ],
+      "respostasCorretas": ["Infotipo 0001 (Atribuição Organizacional)"]
+    }
+  ],
+  "EWM": [
+    {
+      "id": 161,
+      "pergunta": "Qual é o documento central no EWM que representa a instrução para mover um produto de um local para outro dentro do depósito?",
+      "alternativas": [
+        "Ordem de Produção",
+        "Ordem de Venda",
+        "Tarefa de Depósito",
+        "Nota Fiscal"
+      ],
+      "respostasCorretas": ["Tarefa de Depósito"]
+    },
+    {
+      "id": 162,
+      "pergunta": "Qual é a estrutura hierárquica correta para a organização de posições de estoque em um depósito EWM, do maior para o menor?",
+      "alternativas": [
+        "Posição no Depósito → Seção de Depósito → Tipo de Depósito",
+        "Número do Depósito → Centro → Empresa",
+        "Tipo de Depósito → Seção de Depósito → Posição no Depósito",
+        "Área de Atividade → Centro de Trabalho → Fila"
+      ],
+      "respostasCorretas": [
+        "Tipo de Depósito → Seção de Depósito → Posição no Depósito"
+      ]
+    },
+    {
+      "id": 163,
+      "pergunta": "O que é uma 'Unidade de Manuseio' (Handling Unit - HU) no contexto do EWM?",
+      "alternativas": [
+        "Um documento de faturamento para serviços de manuseio e armazenagem.",
+        "Um objeto físico (ex: palete) que agrupa materiais e tem um número único.",
+        "Um relatório de desempenho para um operador de empilhadeira do depósito.",
+        "Um tipo de tarefa de depósito específica para materiais pesados ou frágeis."
+      ],
+      "respostasCorretas": [
+        "Um objeto físico (ex: palete) que agrupa materiais e tem um número único."
+      ]
+    },
+    {
+      "id": 164,
+      "pergunta": "Como funciona a integração EWM e TM?",
+      "alternativas": [
+        "TM envia ordens de transporte para EWM consolidar expedição",
+        "EWM substitui TM",
+        "TM roda apenas no ERP clássico",
+        "Não existe integração"
+      ],
+      "respostasCorretas": [
+        "TM envia ordens de transporte para EWM consolidar expedição"
+      ]
+    },
+    {
+      "id": 165,
+      "pergunta": "O que é uma 'Ordem de Depósito'?",
+      "alternativas": [
+        "O pedido de compra para materiais de consumo utilizados no depósito.",
+        "Um pacote de trabalho que agrupa Tarefas de Depósito para serem executadas por um recurso.",
+        "A solicitação formal para a realização de uma contagem de inventário físico.",
+        "O documento de faturamento para os serviços de armazenagem prestados."
+      ],
+      "respostasCorretas": [
+        "Um pacote de trabalho que agrupa Tarefas de Depósito para serem executadas por um recurso."
+      ]
+    },
+    {
+      "id": 166,
+      "pergunta": "Qual processo do EWM envolve a separação de produtos de uma Unidade de Manuseio (HU) mista em diferentes HUs para a alocação no depósito (putaway)?",
+      "alternativas": [
+        "Embalagem (Packing)",
+        "Carregamento (Loading)",
+        "Separação (Picking)",
+        "Desconsolidação (Deconsolidation)"
+      ],
+      "respostasCorretas": ["Desconsolidação (Deconsolidation)"]
+    },
+    {
+      "id": 167,
+      "pergunta": "Qual ferramenta, frequentemente usada em dispositivos móveis (scanners), serve como a principal interface para os operadores executarem as tarefas no depósito?",
+      "alternativas": [
+        "SAP GUI para Windows",
+        "Fiori Launchpad",
+        "RF Framework (Radio Frequency)",
+        "Microsoft Excel"
+      ],
+      "respostasCorretas": ["RF Framework (Radio Frequency)"]
+    },
+    {
+      "id": 168,
+      "pergunta": "No processo de saída (picking), o que é uma 'Onda' (Wave)?",
+      "alternativas": [
+        "Um tipo de defeito de qualidade que pode ocorrer durante o transporte.",
+        "Um agrupamento de itens de remessa que são liberados juntos para processamento.",
+        "O movimento físico de um palete da área de estoque para a área de expedição.",
+        "Um relatório de produtividade dos operadores de picking do depósito."
+      ],
+      "respostasCorretas": [
+        "Um agrupamento de itens de remessa que são liberados juntos para processamento."
+      ]
+    },
+    {
+      "id": 169,
+      "pergunta": "Para que serve um 'Centro de Trabalho' (Work Center) no EWM?",
+      "alternativas": [
+        "É a sala da gerência do depósito, onde são tomadas as decisões estratégicas.",
+        "É uma unidade onde atividades como embalagem ou desconsolidação são realizadas.",
+        "É um local de descanso e refeitório para os operadores do depósito.",
+        "É a doca de recebimento e conferência dos caminhões que chegam."
+      ],
+      "respostasCorretas": [
+        "É uma unidade onde atividades como embalagem ou desconsolidação são realizadas."
+      ]
+    },
+    {
+      "id": 170,
+      "pergunta": "Qual processo do EWM é responsável por determinar a posição de armazenamento ideal para um produto com base em suas características?",
+      "alternativas": [
+        "Inventário Físico",
+        "Reabastecimento",
+        "Slotting",
+        "Picking"
+      ],
+      "respostasCorretas": ["Slotting"]
+    },
+    {
+      "id": 171,
+      "pergunta": "O que é o 'Quality Inspection Engine' (QIE) no EWM?",
+      "alternativas": [
+        "Um motor de empilhadeira especial usado para transporte de materiais sensíveis.",
+        "Um componente para realizar inspeções de qualidade diretamente no depósito.",
+        "Um relatório de performance dos inspetores de qualidade que atuam no armazém.",
+        "Uma ferramenta para criar notas fiscais para serviços de inspeção."
+      ],
+      "respostasCorretas": [
+        "Um componente para realizar inspeções de qualidade diretamente no depósito."
+      ]
+    },
+    {
+      "id": 172,
+      "pergunta": "Qual é a etapa final no processo de saída de mercadorias que aciona a atualização do estoque no SAP ERP?",
+      "alternativas": [
+        "Criação da Onda",
+        "Picking do material",
+        "Embalagem da mercadoria",
+        "Lançamento da Saída de Mercadorias (PGI)"
+      ],
+      "respostasCorretas": ["Lançamento da Saída de Mercadorias (PGI)"]
+    },
+    {
+      "id": 173,
+      "pergunta": "O processo de 'Reabastecimento' (Replenishment) no EWM serve para:",
+      "alternativas": [
+        "Comprar mais material do fornecedor quando o estoque está baixo.",
+        "Mover estoque da área de reserva para a área de picking principal.",
+        "Realizar o pagamento das faturas de serviços do armazém.",
+        "Devolver material não conforme para o fornecedor de origem."
+      ],
+      "respostasCorretas": [
+        "Mover estoque da área de reserva para a área de picking principal."
+      ]
+    },
+    {
+      "id": 174,
+      "pergunta": "O que é um 'Serviço de Valor Agregado' (Value-Added Service - VAS)?",
+      "alternativas": [
+        "O custo de frete do transporte para a entrega final ao cliente.",
+        "Uma atividade que agrega valor, como etiquetagem ou montagem de kits.",
+        "O seguro da carga transportada contra avarias e roubo.",
+        "Um relatório de performance geral do depósito (KPIs)."
+      ],
+      "respostasCorretas": [
+        "Uma atividade que agrega valor, como etiquetagem ou montagem de kits."
+      ]
+    },
+    {
+      "id": 175,
+      "pergunta": "Verdadeiro ou Falso: Um 'Tipo de Depósito' (Storage Type) é sempre homogêneo, ou seja, só pode conter um único tipo de produto.",
+      "alternativas": ["Verdadeiro", "Falso"],
+      "respostasCorretas": ["Falso"]
+    },
+    {
+      "id": 176,
+      "pergunta": "Qual das seguintes estratégias de remoção de estoque (picking) garante que os produtos mais antigos sejam expedidos primeiro?",
+      "alternativas": [
+        "LIFO (Last-In, First-Out)",
+        "FIFO (First-In, First-Out)",
+        "Remoção por Quantidade Parcial",
+        "Remoção por Stringente"
+      ],
+      "respostasCorretas": ["FIFO (First-In, First-Out)"]
+    },
+    {
+      "id": 177,
+      "pergunta": "A comunicação entre o SAP ERP e o SAP EWM para a transferência de documentos como remessas é feita através de qual tecnologia?",
+      "alternativas": [
+        "E-mail",
+        "Blockchain",
+        "qRFC (Queued Remote Function Call)",
+        "Impressão em papel"
+      ],
+      "respostasCorretas": ["qRFC (Queued Remote Function Call)"]
+    },
+    {
+      "id": 178,
+      "pergunta": "No processo de inventário físico, qual método envolve a contagem de posições no depósito em intervalos regulares durante o ano, em vez de uma única contagem anual?",
+      "alternativas": [
+        "Inventário Anual",
+        "Inventário Contínuo (Cycle Counting)",
+        "Inventário por Amostragem",
+        "Inventário de Emergência"
+      ],
+      "respostasCorretas": ["Inventário Contínuo (Cycle Counting)"]
+    },
+    {
+      "id": 179,
+      "pergunta": "No Mestre de Materiais, quais dados são específicos e essenciais para o funcionamento do produto no EWM?",
+      "alternativas": [
+        "Dados de Vendas e Compras",
+        "Dados de Contabilidade e MRP",
+        "Dados de Depósito (Warehouse Data)",
+        "Dados de Classificação Fiscal"
+      ],
+      "respostasCorretas": ["Dados de Depósito (Warehouse Data)"]
+    },
+    {
+      "id": 180,
+      "pergunta": "O que é um 'Lançamento de Transferência' (Posting Change) no EWM?",
+      "alternativas": [
+        "A transferência física de um produto entre dois depósitos diferentes.",
+        "Uma modificação nas características de um estoque sem movimento físico.",
+        "O ato de postar uma fatura no sistema financeiro para o cliente.",
+        "A troca de um operador de empilhadeira durante o turno de trabalho."
+      ],
+      "respostasCorretas": [
+        "Uma modificação nas características de um estoque sem movimento físico."
+      ]
+    }
+  ]
+}
