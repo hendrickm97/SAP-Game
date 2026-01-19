@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import questionsData from "../app/questions.json";
 
 const INITIAL_LIVES = 5;
-const TIME_PER_QUESTION = 60;
+// const TIME_PER_QUESTION = 60;
 const XP_PER_CORRECT_ANSWER = 100;
 
 const levels = [
@@ -52,7 +52,7 @@ export default function HomePage() {
   const [showFeedback, setShowFeedback] = useState(false);
   const [isCorrect, setIsCorrect] = useState(false);
   const [lives, setLives] = useState(INITIAL_LIVES);
-  const [timer, setTimer] = useState(TIME_PER_QUESTION);
+  // const [timer, setTimer] = useState(TIME_PER_QUESTION);
 
   const [userProfile, setUserProfile] = useState<UserProfile>({
     xp: 0,
@@ -106,7 +106,7 @@ export default function HomePage() {
     let newLevel = currentProfile.level;
 
     const nextLevelInfo = levels.find(
-      (l) => l.level === currentProfile.level + 1
+      (l) => l.level === currentProfile.level + 1,
     );
     if (nextLevelInfo && newXp >= nextLevelInfo.xpRequired) {
       newLevel = nextLevelInfo.level;
@@ -122,7 +122,7 @@ export default function HomePage() {
       setCurrentQuestionIndex((prev) => prev + 1);
       setSelectedAnswers([]);
       setShowFeedback(false);
-      setTimer(TIME_PER_QUESTION);
+      // setTimer(TIME_PER_QUESTION);
     } else {
       setGameState("quizFinished");
     }
@@ -161,7 +161,7 @@ export default function HomePage() {
     setSelectedAnswers((prev) =>
       prev.includes(answer)
         ? prev.filter((a) => a !== answer)
-        : [...prev, answer]
+        : [...prev, answer],
     );
   };
 
@@ -173,7 +173,7 @@ export default function HomePage() {
     setShowFeedback(false);
     setIsCorrect(false);
     setLives(INITIAL_LIVES);
-    setTimer(TIME_PER_QUESTION);
+    // setTimer(TIME_PER_QUESTION);
     setGameState("playing");
   };
 
@@ -181,22 +181,22 @@ export default function HomePage() {
     setGameState("menu");
   };
 
-  useEffect(() => {
-    if (gameState !== "playing" || showFeedback) return;
+  // useEffect(() => {
+  //   if (gameState !== "playing" || showFeedback) return;
 
-    const interval = setInterval(() => {
-      setTimer((prev) => {
-        if (prev <= 1) {
-          clearInterval(interval);
-          handleAnswerSubmit(false);
-          return 0;
-        }
-        return prev - 1;
-      });
-    }, 1000);
+  // const interval = setInterval(() => {
+  //   setTimer((prev) => {
+  //     if (prev <= 1) {
+  //       clearInterval(interval);
+  //       handleAnswerSubmit(false);
+  //       return 0;
+  //     }
+  //     return prev - 1;
+  //   });
+  // }, 1000);
 
-    return () => clearInterval(interval);
-  }, [gameState, showFeedback, handleAnswerSubmit]);
+  //   return () => clearInterval(interval);
+  // }, [gameState, showFeedback, handleAnswerSubmit]);
 
   if (!isNameSet) {
     return (
@@ -379,7 +379,7 @@ export default function HomePage() {
       >
         <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center gap-8 bg-white px-6 py-2 rounded-full shadow-lg">
           <div className="flex items-center gap-2">
-            <span className="font-bold text-lg text-indigo-600">{timer}s</span>
+            {/* <span className="font-bold text-lg text-indigo-600">{timer}s</span> */}
           </div>
           <div className="flex items-center gap-1">
             {Array(lives)
@@ -412,11 +412,11 @@ export default function HomePage() {
                   ? currentQuestion.respostasCorretas.includes(alt)
                     ? "bg-green-100 border-green-500 text-green-800 font-semibold"
                     : selectedAnswers.includes(alt)
-                    ? "bg-red-100 border-red-500 text-red-800 font-semibold"
-                    : "bg-white border-gray-300 text-gray-800"
+                      ? "bg-red-100 border-red-500 text-red-800 font-semibold"
+                      : "bg-white border-gray-300 text-gray-800"
                   : selectedAnswers.includes(alt)
-                  ? "bg-indigo-600 border-indigo-600 text-white shadow-md"
-                  : "bg-white border-gray-300 text-gray-800 hover:border-indigo-400"
+                    ? "bg-indigo-600 border-indigo-600 text-white shadow-md"
+                    : "bg-white border-gray-300 text-gray-800 hover:border-indigo-400"
               }`}
               disabled={showFeedback}
             >
